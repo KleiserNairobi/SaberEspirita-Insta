@@ -1,37 +1,24 @@
-export interface CalendarEvent {
-  id: string;
-  date: string; // DD/MM/YYYY
-  canal: string;
-  formato: string;
-  hookA: string;
-  hookB: string;
-  descricao: string;
-  cta: string;
-  objetivo: "TOFU" | "MOFU" | "BOFU";
-  pilar: string;
-  responsavel: string[];
-  brief: string[];
-  metrica: string;
-  status: "Ideia" | "Aprovado" | "Em Produção" | "Produzido" | "Publicado";
-}
-
-export const pilares = [
-  "Estudo Doutrinário",
-  "Reflexão Moral",
-  "Prece e Consolo",
-  "Educação Espírita",
-  "Prova e Autoridade",
-  "Produto/App",
-];
-
-export const formatos = ["Carrossel", "Reels", "Stories", "Post Estático"];
-
-export const objetivos = ["TOFU", "MOFU", "BOFU"];
-
-export const statusOptions = [
-  "Ideia",
-  "Aprovado",
-  "Em Produção",
-  "Produzido",
-  "Publicado",
-];
+export {
+  PILARES as pilares,
+  FORMATOS as formatos,
+  OBJETIVOS as objetivos,
+  STATUS_OPTIONS as statusOptions,
+  RESPONSAVEIS as responsaveis,
+  calendarEventInputSchema,
+  calendarEventSchema,
+  parseEventDate,
+  compareEventDates,
+  brDateToIso,
+  isoDateToBr,
+  classifyDiretriz,
+  type CalendarEvent,
+  type CalendarEventInput,
+  type ProductionKit,
+  type ProductionSlide,
+  type GenerateProductionKitRequest,
+  type Pilar,
+  type Formato,
+  type Objetivo,
+  type EventStatus,
+  type DiretrizCategoria,
+} from "@shared/events";
