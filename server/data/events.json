@@ -1,13 +1,58 @@
 [
   {
-    "id": "1",
-    "date": "03/03/2026",
+    "id": "38",
+    "date": "01/01/2027",
+    "canal": "Instagram",
+    "formato": "Post Estático",
+    "hookA": "Ano novo, mesma alma: o que realmente se renova?",
+    "hookB": "Por que esperamos que o calendário mude o que somos?",
+    "descricao": "A virada do ano traz a promessa de recomeço. Mas, à luz do Espiritismo, a renovação verdadeira não depende de uma data: ela nasce de decisões conscientes e da reforma íntima.\n\nAllan Kardec, em O Livro dos Espíritos (q. 919), lembra que o progresso espiritual é fruto do esforço próprio. Não há atalhos mágicos — há constância, estudo e prática do bem.\n\nQue 2027 seja um ano de passos firmes na jornada, com metas espirituais realistas e serenidade para recomeçar quantas vezes for necessário.\n\n#AnoNovo #Espiritismo #ReformaÍntima #AllanKardec #SaberEspírita",
+    "cta": "Salve este post para lembrar: a renovação começa dentro de você.",
+    "objetivo": "TOFU",
+    "pilar": "Reflexão Moral",
+    "responsavel": [
+      "E1",
+      "E3",
+      "E4"
+    ],
+    "brief": [
+      "Fundo off-white com tipografia Playfair Display em verde-musgo para o título e Source Serif 4 para o texto, layout limpo e arejado.",
+      "Elemento visual sutil: uma linha do tempo estilizada em verde-sálvia, com um ponto de partida e um caminho ascendente, sem ícones de clipart.",
+      "Alto contraste e hierarquia clara, com bastante espaço em branco para leitura confortável do público 45+."
+    ],
+    "metrica": "Salvamentos",
+    "status": "Programado",
+    "productionKit": {
+      "selectedHook": "B",
+      "hookText": "Por que esperamos que o calendário mude o que somos?",
+      "tool": "BestContent Social",
+      "promptBestContent": "Siga estritamente o Brand Kit da marca (paleta verde-musgo/sálvia/bege/off-white, tipografia Playfair Display + Source Serif 4, logo fixo e composição editorial arejada). Não use cores fora do Brand Kit (como azul ou dourado), não use ícones de clipart e mantenha unidade visual absoluta em todos os slides.\n\nFormato: Post Estático para Feed Instagram, proporção 4:5 (1080x1350px). Objetivo: TOFU — gerar reflexão e salvamentos. \n\nArte única (Slide 1 / Capa / Gancho): fundo off-white arejado com textura sutil de papel editorial. No centro, em Playfair Display, cor verde-musgo, com uma palavra em itálico para destaque tipográfico, o texto exato: \"Por que esperamos que o calendário mude o que *somos*?\" (a palavra 'somos' em itálico). Abaixo, com respiro generoso, em Source Serif 4, cor verde-musgo suave, o parágrafo explicativo: \"Allan Kardec, em O Livro dos Espíritos (q. 919), ensina que o progresso espiritual é fruto do esforço próprio. A renovação verdadeira não depende de uma data, mas de decisões conscientes e da reforma íntima.\" Elemento visual sutil: uma linha do tempo estilizada em verde-sálvia, fina e quase imperceptível, com um ponto de partida e um caminho ascendente, posicionada na base da arte, sem competir com o texto. Logo da marca no rodapé, conforme Brand Kit. Alto contraste e hierarquia clara, com bastante espaço em branco para leitura confortável do público 45+.",
+      "slides": [
+        {
+          "numero": 1,
+          "titulo": "Arte principal",
+          "texto": "Por que esperamos que o calendário mude o que *somos*?\n\nAllan Kardec, em O Livro dos Espíritos (q. 919), ensina que o progresso espiritual é fruto do esforço próprio. A renovação verdadeira não depende de uma data, mas de decisões conscientes e da reforma íntima.",
+          "visual": "Fundo off-white arejado com textura sutil de papel editorial. Título em Playfair Display, verde-musgo, com a palavra 'somos' em itálico. Parágrafo em Source Serif 4, verde-musgo suave, com entrelinha generosa. Linha do tempo estilizada em verde-sálvia, fina e quase imperceptível, na base. Logo fixo no rodapé. Muito respiro em branco."
+        }
+      ],
+      "promptImagem": "Fotografia editorial serena e minimalista: uma mesa de estudo em luz natural suave, com um livro aberto de capa discreta em tons de bege e verde-musgo, ao lado de uma pequena folha de oliveira desfocada. Fundo em off-white arejado, com textura sutil de papel. Paleta exclusiva de verde-musgo, verde-sálvia, bege, areia e off-white. Sem texto embutido, sem azul, sem dourado, sem ícones ou clipart. Atmosfera acolhedora, sofisticada e contemplativa, com bastante espaço negativo para respiro visual.",
+      "dicasDesign": [
+        "Mantenha o título em Playfair Display com a palavra 'somos' em itálico para criar ênfase tipográfica elegante, sem alterar a frase do hook.",
+        "Use alto contraste entre o texto verde-musgo e o fundo off-white, com entrelinha generosa no parágrafo em Source Serif 4 para leitura confortável do público 45+.",
+        "Posicione a linha do tempo em verde-sálvia de forma muito sutil na base da arte, sem competir com o texto, e reserve margens amplas para o respiro editorial."
+      ],
+      "generatedAt": "2026-12-30T14:21:43.476Z"
+    }
+  },
+  {
+    "id": "39",
+    "date": "02/01/2027",
     "canal": "Instagram",
     "formato": "Carrossel",
-    "hookA": "Você sabe o que é fé raciocinada?",
-    "hookB": "A sua fé tem lógica? Descubra o poder da fé raciocinada.",
-    "descricao": "A fé espírita não é cega. Ela se baseia na lógica, na razão e na observação dos fatos. Neste carrossel, exploramos como o Espiritismo une ciência, filosofia e religião para oferecer uma compreensão profunda da vida e do universo.",
-    "cta": "Gostou? Salve este post para consultar depois e compartilhe com um amigo que precisa conhecer essa visão!",
+    "hookA": "O que os primeiros cristãos realmente acreditavam sobre a morte?",
+    "hookB": "A reencarnação foi esquecida ou sempre foi polêmica?",
+    "descricao": "Muitos acreditam que a reencarnação é uma ideia recente ou exótica. No entanto, a Doutrina Espírita a apresenta como lei natural, fundada na justiça e na misericórdia divinas.\n\nEm O Livro dos Espíritos (q. 166), Kardec aborda a pluralidade das existências como meio de aperfeiçoamento. A ideia não é nova: filósofos antigos e tradições religiosas já a discutiam, e o Cristianismo primitivo conviveu com ela antes de sua marginalização.\n\nDeslize para compreender por que a reencarnação não é castigo, mas oportunidade de recomeço e aprendizado.\n\n#Reencarnação #Espiritismo #O Livro dos Espíritos #História #SaberEspírita",
+    "cta": "Compartilhe este carrossel com quem ainda tem dúvidas sobre a reencarnação.",
     "objetivo": "TOFU",
     "pilar": "Estudo Doutrinário",
     "responsavel": [
@@ -16,330 +61,200 @@
       "E4"
     ],
     "brief": [
-      "Imagem principal: um cérebro se conectando a um coração com uma luz suave.",
-      "Paleta de cores: azul profundo, branco e dourado.",
-      "Tipografia: uma fonte serifada elegante para títulos e uma fonte sem serifa para o corpo do texto."
-    ],
-    "metrica": "Salvamentos",
-    "status": "Publicado"
-  },
-  {
-    "id": "2",
-    "date": "05/03/2026",
-    "canal": "Instagram",
-    "formato": "Reels",
-    "hookA": "Pare de sofrer sem entender o porquê.",
-    "hookB": "3 lições do Espiritismo para lidar com a dor.",
-    "descricao": "A dor faz parte da jornada evolutiva, mas não precisa ser um fardo. No vídeo de hoje, trazemos 3 reflexões da Doutrina Espírita que vão te ajudar a ressignificar os momentos difíceis e encontrar consolo na certeza de que tudo tem um propósito.",
-    "cta": "Assista até o final e comente qual lição mais tocou você.",
-    "objetivo": "MOFU",
-    "pilar": "Reflexão Moral",
-    "responsavel": [
-      "E2",
-      "E3",
-      "E4"
-    ],
-    "brief": [
-      "Cenas que transmitam paz e superação (nascer do sol, pessoa meditando).",
-      "Legendas curtas e impactantes sincronizadas com a narração.",
-      "Música instrumental serena e inspiradora."
-    ],
-    "metrica": "Comentários",
-    "status": "Publicado"
-  },
-  {
-    "id": "3",
-    "date": "07/03/2026",
-    "canal": "Instagram",
-    "formato": "Stories",
-    "hookA": "Quiz Espírita: Teste seus conhecimentos!",
-    "hookB": "Você é um expert em Doutrina Espírita?",
-    "descricao": "Sequência de 5 perguntas interativas sobre conceitos básicos do Espiritismo (Reencarnação, Lei de Causa e Efeito, etc.). Use a caixa de perguntas e enquetes para engajar a audiência.",
-    "cta": "Responda o quiz e veja sua pontuação! Quer aprender mais? Baixe nosso app!",
-    "objetivo": "BOFU",
-    "pilar": "Educação Espírita",
-    "responsavel": [
-      "E2",
-      "E3"
-    ],
-    "brief": [
-      "Fundo com a identidade visual da marca.",
-      "Ícones simples para ilustrar as perguntas.",
-      "Animações sutis para transição entre os stories."
-    ],
-    "metrica": "Taxa de conclusão do quiz",
-    "status": "Publicado"
-  },
-  {
-    "id": "4",
-    "date": "08/03/2026",
-    "canal": "Instagram",
-    "formato": "Post Estático",
-    "hookA": "A força da mulher na jornada espiritual.",
-    "hookB": "Homenagem ao Dia da Mulher: a visão espírita sobre a evolução feminina.",
-    "descricao": "No Dia Internacional da Mulher, uma reflexão sobre o papel fundamental da mulher na construção de um mundo mais justo e fraterno, sob a ótica da imortalidade da alma e da igualdade perante as leis divinas.",
-    "cta": "Marque uma mulher que te inspira e representa a força da alma feminina.",
-    "objetivo": "TOFU",
-    "pilar": "Reflexão Moral",
-    "responsavel": [
-      "E3",
-      "E4",
-      "E5"
-    ],
-    "brief": [
-      "Arte simbólica: uma figura feminina estilizada com uma aura de luz.",
-      "Cores suaves e acolhedoras (tons pastel, dourado).",
-      "Frase de destaque de uma autora espírita (ex: Joanna de Ângelis)."
+      "Slide 1 com fundo verde-musgo chapado e título em Playfair Display branco; slides seguintes alternando fundo off-white e bege.",
+      "Uso de citações destacadas em Source Serif 4 com aspas estilizadas, sem elementos gráficos infantis.",
+      "Fechamento com imagem editorial suave de luz natural (paisagem serena) e chamada para salvar."
     ],
     "metrica": "Compartilhamentos",
-    "status": "Publicado"
+    "status": "Programado",
+    "productionKit": {
+      "selectedHook": "A",
+      "hookText": "O que os primeiros cristãos realmente acreditavam sobre a morte?",
+      "tool": "BestContent Social",
+      "promptBestContent": "Siga estritamente o Brand Kit da marca (paleta verde-musgo/sálvia/bege/off-white, tipografia Playfair Display + Source Serif 4, logo fixo e composição editorial arejada). Não use cores fora do Brand Kit (como azul ou dourado), não use ícones de clipart e mantenha unidade visual absoluta em todos os slides.\n\nFormato: Carrossel editorial para Feed Instagram, proporção 4:5 (1080x1350px), 6 slides. Objetivo: TOFU, métrica-chave: compartilhamentos. Tom: sereno, culto, acolhedor, fiel a Allan Kardec e autores clássicos do Espiritismo.\n\nSlide 1 (Capa): Fundo verde-musgo chapado com texto off-white. Título principal em Playfair Display, com itálico em uma palavra-chave: \"O que os primeiros cristãos realmente acreditavam sobre a *morte*?\" (exatamente este texto, sem alterações). Logo fixo no rodapé. Sem outros elementos gráficos.\n\nSlide 2: Fundo off-white arejado com textura sutil de papel. Título editorial em Playfair Display: \"A Reencarnação entre os Pais da Igreja\". Parágrafos em Source Serif 4, separados por espaço: \"Nos primeiros séculos do Cristianismo, a ideia de múltiplas existências não era estranha a muitos pensadores cristãos. Orígenes de Alexandria, no século III, defendia a pré-existência das almas e a possibilidade de retornos sucessivos como meio de purificação e aprendizado.\" / \"Essa concepção dialogava com tradições filosóficas gregas e judaicas, mas foi gradualmente marginalizada por concílios posteriores. Ainda assim, permaneceu viva em correntes cristãs orientais e em textos apócrifos, demonstrando que a pluralidade das vidas nunca foi uma invenção moderna.\"\n\nSlide 3: Fundo bege suave. Título: \"O que Dizem os Espíritos\". Texto: \"Em O Livro dos Espíritos, questão 166, Kardec pergunta aos Espíritos sobre a pluralidade das existências. A resposta é clara: a reencarnação é uma lei natural, necessária ao aperfeiçoamento moral e intelectual do ser humano.\" / \"Não se trata de castigo, mas de oportunidade. Cada nova existência oferece ao Espírito a chance de reparar erros, desenvolver virtudes e ampliar sua compreensão da vida espiritual. A justiça divina se manifesta na possibilidade de recomeço, não na condenação eterna.\"\n\nSlide 4: Fundo verde-musgo chapado com texto off-white. Título: \"A Lei de Causa e Efeito\". Texto: \"A reencarnação está intrinsecamente ligada à lei de causa e efeito, apresentada por Kardec em O Céu e o Inferno e A Gênese. Nossas ações geram consequências que nos acompanham além da morte, mas nunca de forma fatalista.\" / \"O Espírito reencarna para colher os frutos de suas escolhas e, ao mesmo tempo, semear novas possibilidades. A lei não é vingança: é pedagogia divina. Compreender isso desfaz a imagem de um Deus punidor e revela um Pai misericordioso que oferece sempre novos caminhos.\"\n\nSlide 5: Fundo off-white arejado. Título: \"Por que a Reencarnação Desapareceu?\" Texto: \"A partir do século IV, concílios da Igreja passaram a condenar a ideia de vidas sucessivas, associando-a a correntes consideradas heréticas. Fatores políticos e teológicos contribuíram para seu apagamento gradual da doutrina oficial.\" / \"No entanto, a Doutrina Espírita resgata esse ensinamento à luz da razão e da ciência, como propõe Kardec em O Evangelho segundo o Espiritismo. A reencarnação não é um dogma novo, mas uma chave de leitura que harmoniza justiça, misericórdia e evolução espiritual.\"\n\nSlide 6 (Fechamento): Fundo com fotografia editorial suave de luz natural (paisagem serena, tons de verde-musgo e bege, sem texto embutido). Título em Playfair Display: \"Um Convite à Reflexão\". Texto em Source Serif 4: \"A reencarnação não é castigo, mas oportunidade de recomeço e aprendizado. Compartilhe este carrossel com quem ainda tem dúvidas sobre a pluralidade das existências e ajude a espalhar uma compreensão mais serena e profunda da vida espiritual.\" Logo fixo no rodapé. Sem botões falsos ou palavras soltas.",
+      "slides": [
+        {
+          "numero": 1,
+          "titulo": "Capa",
+          "texto": "O que os primeiros cristãos realmente acreditavam sobre a *morte*?",
+          "visual": "Fundo verde-musgo chapado, texto off-white em Playfair Display com itálico em 'morte'. Logo fixo no rodapé. Composição minimalista e arejada."
+        },
+        {
+          "numero": 2,
+          "titulo": "A Reencarnação entre os Pais da Igreja",
+          "texto": "Nos primeiros séculos do Cristianismo, a ideia de múltiplas existências não era estranha a muitos pensadores cristãos. Orígenes de Alexandria, no século III, defendia a pré-existência das almas e a possibilidade de retornos sucessivos como meio de purificação e aprendizado.\n\nEssa concepção dialogava com tradições filosóficas gregas e judaicas, mas foi gradualmente marginalizada por concílios posteriores. Ainda assim, permaneceu viva em correntes cristãs orientais e em textos apócrifos, demonstrando que a pluralidade das vidas nunca foi uma invenção moderna.",
+          "visual": "Fundo off-white arejado com textura sutil de papel. Título em Playfair Display, parágrafos em Source Serif 4 com boa entrelinha. Logo fixo no rodapé."
+        },
+        {
+          "numero": 3,
+          "titulo": "O que Dizem os Espíritos",
+          "texto": "Em O Livro dos Espíritos, questão 166, Kardec pergunta aos Espíritos sobre a pluralidade das existências. A resposta é clara: a reencarnação é uma lei natural, necessária ao aperfeiçoamento moral e intelectual do ser humano.\n\nNão se trata de castigo, mas de oportunidade. Cada nova existência oferece ao Espírito a chance de reparar erros, desenvolver virtudes e ampliar sua compreensão da vida espiritual. A justiça divina se manifesta na possibilidade de recomeço, não na condenação eterna.",
+          "visual": "Fundo bege suave. Título em Playfair Display com itálico em 'Espíritos'. Parágrafos em Source Serif 4, espaçamento generoso. Logo fixo."
+        },
+        {
+          "numero": 4,
+          "titulo": "A Lei de Causa e Efeito",
+          "texto": "A reencarnação está intrinsecamente ligada à lei de causa e efeito, apresentada por Kardec em O Céu e o Inferno e A Gênese. Nossas ações geram consequências que nos acompanham além da morte, mas nunca de forma fatalista.\n\nO Espírito reencarna para colher os frutos de suas escolhas e, ao mesmo tempo, semear novas possibilidades. A lei não é vingança: é pedagogia divina. Compreender isso desfaz a imagem de um Deus punidor e revela um Pai misericordioso que oferece sempre novos caminhos.",
+          "visual": "Fundo verde-musgo chapado, texto off-white. Título em Playfair Display com itálico em 'Causa'. Parágrafos em Source Serif 4. Logo fixo no rodapé."
+        },
+        {
+          "numero": 5,
+          "titulo": "Por que a Reencarnação Desapareceu?",
+          "texto": "A partir do século IV, concílios da Igreja passaram a condenar a ideia de vidas sucessivas, associando-a a correntes consideradas heréticas. Fatores políticos e teológicos contribuíram para seu apagamento gradual da doutrina oficial.\n\nNo entanto, a Doutrina Espírita resgata esse ensinamento à luz da razão e da ciência, como propõe Kardec em O Evangelho segundo o Espiritismo. A reencarnação não é um dogma novo, mas uma chave de leitura que harmoniza justiça, misericórdia e evolução espiritual.",
+          "visual": "Fundo off-white arejado com textura sutil. Título em Playfair Display com itálico em 'Desapareceu'. Parágrafos em Source Serif 4. Logo fixo."
+        },
+        {
+          "numero": 6,
+          "titulo": "Um Convite à Reflexão",
+          "texto": "A reencarnação não é castigo, mas oportunidade de recomeço e aprendizado. Compartilhe este carrossel com quem ainda tem dúvidas sobre a pluralidade das existências e ajude a espalhar uma compreensão mais serena e profunda da vida espiritual.",
+          "visual": "Fotografia editorial suave com luz natural (paisagem serena em tons de verde-musgo e bege, sem texto embutido). Título e texto sobrepostos em área de respiro, com logo fixo no rodapé."
+        }
+      ],
+      "promptImagem": "Fotografia editorial serena em tons de verde-musgo, sálvia, bege e off-white, com luz natural suave e difusa. Cena de paisagem tranquila ao amanhecer ou entardecer: colinas suaves, árvores desfocadas em primeiro plano, atmosfera de introspecção e paz. Sem texto embutido, sem elementos gráficos, sem azul ou dourado. Composição minimalista com bastante espaço negativo para sobreposição de texto. Estilo fotográfico realista, textura natural, profundidade de campo suave, paleta estritamente dentro do Brand Kit.",
+      "dicasDesign": [
+        "Mantenha o contraste alto entre texto e fundo: no fundo verde-musgo, use texto off-white; no fundo off-white/bege, use texto em verde-musgo escuro para legibilidade do público 45+.",
+        "Respeite o respiro entre título e parágrafos: pelo menos 24px de espaço e entrelinha generosa (1.5) no Source Serif 4 para leitura confortável.",
+        "Não adicione ícones, setas ou ornamentos que não estejam no Brand Kit; a elegância vem da tipografia e do espaço em branco. Mantenha o logo fixo no mesmo local em todos os slides."
+      ],
+      "generatedAt": "2026-12-30T14:43:48.224Z"
+    }
   },
   {
-    "id": "5",
-    "date": "10/03/2026",
+    "id": "40",
+    "date": "04/01/2027",
     "canal": "Instagram",
     "formato": "Carrossel",
-    "hookA": "O guia definitivo para começar a estudar 'O Livro dos Espíritos'.",
-    "hookB": "'O Livro dos Espíritos' parece complicado? Nós te ajudamos.",
-    "descricao": "Desvende a obra fundamental da Doutrina Espírita. Neste guia, mostramos um passo a passo para iniciar seus estudos, com dicas de como interpretar as perguntas e respostas, e como aplicar os ensinamentos no seu dia a dia.",
-    "cta": "Salve este guia e comece hoje mesmo sua jornada de conhecimento!",
-    "objetivo": "MOFU",
-    "pilar": "Estudo Doutrinário",
+    "hookA": "Por que a Inquisição perseguiu tantas pessoas que diziam ouvir vozes?",
+    "hookB": "Mediunidade espontânea: o que a história não contou?",
+    "descricao": "A Inquisição condenou muitos por 'bruxaria' e 'comunicação com espíritos'. Séculos depois, o Espiritismo oferece uma chave de leitura racional: a mediunidade é uma faculdade natural, não um pacto demoníaco.\n\nEm O Livro dos Médiuns, Kardec explica que a mediunidade é uma disposição orgânica e psíquica que pode se manifestar de forma espontânea, sem qualquer relação com o sobrenatural. Muitas vítimas da Inquisição provavelmente eram médiuns incompreendidos.\n\nDeslize para entender como o estudo sério desmistifica o medo e devolve dignidade a um fenômeno humano.\n\n#Mediunidade #Inquisição #História #Espiritismo #SaberEspírita",
+    "cta": "Salve este carrossel para consultar depois e compartilhe com quem estuda mediunidade.",
+    "objetivo": "TOFU",
+    "pilar": "Educação Espírita",
     "responsavel": [
       "E1",
       "E3",
       "E4"
     ],
     "brief": [
-      "Imagem da capa de 'O Livro dos Espíritos' em destaque.",
-      "Layout organizado em tópicos e bullet points.",
-      "Ícones para representar cada dica (livro, lupa, lâmpada)."
+      "Capa com fundo verde-musgo e tipografia Playfair Display em off-white, criando contraste dramático e elegante.",
+      "Slides internos com fundo bege e citações de O Livro dos Médiuns em destaque, usando Source Serif 4.",
+      "Imagem editorial suave de manuscritos antigos ou luz natural sobre mesa de estudo, sem tons sombrios."
     ],
     "metrica": "Salvamentos",
-    "status": "Publicado"
+    "status": "Programado",
+    "productionKit": {
+      "selectedHook": "A",
+      "hookText": "Por que a Inquisição perseguiu tantas pessoas que diziam ouvir vozes?",
+      "tool": "BestContent Social",
+      "promptBestContent": "Crie um carrossel editorial de 7 slides (1080x1350px) com a paleta exclusiva verde-musgo, verde-sálvia, bege, creme/off-white e preto-carvão. Tipografia: Playfair Display para títulos (com itálico elegante em 1 palavra-chave) e Source Serif 4 para o corpo, em fonte grande e alto contraste. Estrutura unificada: Slide 1 (Capa) e Slide 7 (Fechamento) com fotografia editorial serena em tons verde-musgo/sálvia, leve escurecimento para contraste e texto em off-white. Todos os slides internos (2 a 6) em fundo creme/off-white uniforme, texto em verde-musgo muito escuro/preto-carvão, coluna única larga (75-80% da largura), sem duas colunas, sem ornamentos laterais e sem ícones de clipart. Na base inferior de cada slide interno, um ramo fino e contínuo de videira em line art monocromático discreto, atravessando a borda inferior da esquerda para a direita, criando efeito de carrossel infinito. Conteúdo exato por slide: Slide 1 (Capa): texto principal exato 'Por que a Inquisição perseguiu tantas pessoas que diziam ouvir vozes?' com a palavra 'vozes' em itálico. Slide 2: título 'O Que Diziam os Manuscritos'; corpo em dois parágrafos: 'Entre os séculos XIV e XVII, tribunais eclesiásticos e civis julgaram milhares por bruxaria e comunicação com espíritos.' e 'Muitos relatos descrevem pessoas que ouviam vozes e viam presenças sem explicação. A ignorância das leis espirituais transformou experiências em crime.' Slide 3: título 'Mediunidade Não É Sobrenatural'; corpo: 'Allan Kardec define a mediunidade como faculdade natural, uma disposição orgânica e psíquica que pode se manifestar espontaneamente.' e 'Em O Livro dos Médiuns, ele a descreve sem qualquer relação com pactos demoníacos. É uma faculdade humana, não um dom.' Slide 4: título 'Médiuns Incompreendidos'; corpo: 'Muitas vítimas da Inquisição provavelmente eram médiuns incompreendidos, sem instrução para entender o que sentiam.' e 'A Doutrina Espírita oferece chave racional: estudar a faculdade mediúnica devolve dignidade a um fenômeno humano.' Slide 5: título 'Da Condenação ao Estudo'; corpo: 'O Espiritismo não nega a história: reconhece que a perseguição nasceu do medo do desconhecido.' e 'Kardec propõe observação metódica e critério racional para distinguir fenômenos autênticos de ilusões e superstições.' Slide 6: título 'O Medo Dissolvido pelo Conhecimento'; corpo: 'Quando a mediunidade é estudada com seriedade, o medo cede lugar à compreensão e à responsabilidade.' e 'O conhecimento das leis espirituais desmistifica o sobrenatural e devolve serenidade a quem vive essas experiências.' Slide 7 (Fechamento): texto em off-white: 'A mediunidade é faculdade natural, não pacto demoníaco. Salve este carrossel para consultar depois e compartilhe com quem estuda mediunidade.'",
+      "slides": [
+        {
+          "numero": 1,
+          "titulo": "Capa",
+          "texto": "Por que a Inquisição perseguiu tantas pessoas que diziam ouvir *vozes*?",
+          "visual": "Fotografia editorial serena em tons verde-musgo e sálvia, com leve escurecimento para alto contraste. Texto em off-white, Playfair Display grande, com a palavra 'vozes' em itálico. Coluna única centralizada. Sem ornamentos laterais."
+        },
+        {
+          "numero": 2,
+          "titulo": "O Que Diziam os Manuscritos",
+          "texto": "Entre os séculos XIV e XVII, tribunais eclesiásticos e civis julgaram milhares por bruxaria e comunicação com espíritos.\n\nMuitos relatos descrevem pessoas que ouviam vozes e viam presenças sem explicação. A ignorância das leis espirituais transformou experiências em crime.",
+          "visual": "Fundo creme/off-white uniforme. Texto em verde-musgo muito escuro/preto-carvão, alto contraste. Título em Playfair Display no topo; corpo em Source Serif 4, coluna única larga. Ramo fino de videira em line art monocromático na base inferior, da esquerda para a direita."
+        },
+        {
+          "numero": 3,
+          "titulo": "Mediunidade Não É Sobrenatural",
+          "texto": "Allan Kardec define a mediunidade como faculdade natural, uma disposição orgânica e psíquica que pode se manifestar espontaneamente.\n\nEm O Livro dos Médiuns, ele a descreve sem qualquer relação com pactos demoníacos. É uma faculdade humana, não um dom.",
+          "visual": "Fundo creme/off-white uniforme. Texto em verde-musgo muito escuro/preto-carvão. Título em Playfair Display; corpo em Source Serif 4, coluna única larga. Ramo fino de videira na base inferior, contínuo para o próximo slide."
+        },
+        {
+          "numero": 4,
+          "titulo": "Médiuns Incompreendidos",
+          "texto": "Muitas vítimas da Inquisição provavelmente eram médiuns incompreendidos, sem instrução para entender o que sentiam.\n\nA Doutrina Espírita oferece chave racional: estudar a faculdade mediúnica devolve dignidade a um fenômeno humano.",
+          "visual": "Fundo creme/off-white uniforme. Texto em verde-musgo muito escuro/preto-carvão. Título em Playfair Display; corpo em Source Serif 4, coluna única larga. Ramo fino de videira na base inferior, contínuo."
+        },
+        {
+          "numero": 5,
+          "titulo": "Da Condenação ao Estudo",
+          "texto": "O Espiritismo não nega a história: reconhece que a perseguição nasceu do medo do desconhecido.\n\nKardec propõe observação metódica e critério racional para distinguir fenômenos autênticos de ilusões e superstições.",
+          "visual": "Fundo creme/off-white uniforme. Texto em verde-musgo muito escuro/preto-carvão. Título em Playfair Display; corpo em Source Serif 4, coluna única larga. Ramo fino de videira na base inferior, contínuo."
+        },
+        {
+          "numero": 6,
+          "titulo": "O Medo Dissolvido pelo Conhecimento",
+          "texto": "Quando a mediunidade é estudada com seriedade, o medo cede lugar à compreensão e à responsabilidade.\n\nO conhecimento das leis espirituais desmistifica o sobrenatural e devolve serenidade a quem vive essas experiências.",
+          "visual": "Fundo creme/off-white uniforme. Texto em verde-musgo muito escuro/preto-carvão. Título em Playfair Display; corpo em Source Serif 4, coluna única larga. Ramo fino de videira na base inferior, contínuo."
+        },
+        {
+          "numero": 7,
+          "titulo": "Fechamento",
+          "texto": "A mediunidade é faculdade natural, não pacto demoníaco. Salve este carrossel para consultar depois e compartilhe com quem estuda mediunidade.",
+          "visual": "Fotografia editorial serena em tons verde-musgo e sálvia, com leve escurecimento para contraste. Texto em off-white, Playfair Display e Source Serif 4, coluna única centralizada. Assinatura com logo do Brand Kit na base, sem caixas adicionais."
+        }
+      ],
+      "promptImagem": "Fotografia editorial serena de uma janela histórica de pedra em ambiente europeu antigo, com feixe de luz natural suave entrando e iluminando manuscritos e livros antigos sobre uma mesa de madeira discreta. Paleta exclusivamente em tons de verde-musgo, verde-sálvia, bege e creme. Atmosfera contemplativa e acolhedora, sem elementos fúnebres. Enquadramento limpo com espaço negativo para texto, sem texto embutido na imagem.",
+      "dicasDesign": [
+        "Mantenha o contraste de luminância alto em todos os slides: texto verde-musgo muito escuro sobre creme/off-white nos slides internos e off-white sobre verde-musgo escuro na capa e no fechamento.",
+        "Use fonte grande e entrelinha generosa no corpo (Source Serif 4) para leitores 45+ e pessoas com baixa visão; nunca reduza a fonte para caber texto extra.",
+        "O ramo de videira na base deve ser fino e discreto, em monocromático, sem competir com o texto e sempre contínuo para reforçar o efeito de carrossel infinito."
+      ],
+      "generatedAt": "2026-12-30T19:03:46.249Z"
+    }
   },
   {
-    "id": "6",
-    "date": "12/03/2026",
-    "canal": "Instagram",
-    "formato": "Reels",
-    "hookA": "Ansiedade: uma perspectiva espiritual.",
-    "hookB": "Como a prece pode acalmar sua mente.",
-    "descricao": "A ansiedade é um dos grandes males da atualidade. Veja neste vídeo como a prece, quando feita com o coração, pode ser uma ferramenta poderosa para serenar a mente e fortalecer o espírito.",
-    "cta": "Precisa de um momento de paz? Ouça nossa prece guiada no app. Link na bio.",
-    "objetivo": "MOFU",
-    "pilar": "Prece e Consolo",
-    "responsavel": [
-      "E2",
-      "E3",
-      "E4"
-    ],
-    "brief": [
-      "Imagens que transmitam calma e introspecção.",
-      "Narração em voz suave e acolhedora.",
-      "Legendas que reforcem a message principal."
-    ],
-    "metrica": "Cliques no link da bio",
-    "status": "Publicado"
-  },
-  {
-    "id": "7",
-    "date": "14/03/2026",
-    "canal": "Instagram",
-    "formato": "Stories",
-    "hookA": "Bastidores do Saber Espírita.",
-    "hookB": "Como criamos o conteúdo que você vê aqui?",
-    "descricao": "Mostre a equipe (sem revelar identidades, se preferir), o processo de estudo, a escolha dos temas e a criação das artes. Gere conexão e mostre a seriedade por trás do trabalho.",
-    "cta": "O que mais você gostaria de ver nos bastidores? Mande sua sugestão!",
-    "objetivo": "TOFU",
-    "pilar": "Prova e Autoridade",
-    "responsavel": [
-      "E2",
-      "E5"
-    ],
-    "brief": [
-      "Vídeos curtos e autênticos.",
-      "Use a figurinha 'caixa de perguntas'.",
-      "Mostre livros e materiais de estudo."
-    ],
-    "metrica": "Respostas na caixa de perguntas",
-    "status": "Publicado"
-  },
-  {
-    "id": "8",
-    "date": "17/03/2026",
-    "canal": "Instagram",
-    "formato": "Carrossel",
-    "hookA": "5 passos para aplicar a caridade no seu dia.",
-    "hookB": "A caridade vai além da esmola. Saiba como praticá-la.",
-    "descricao": "A caridade moral é um dos pilares do Espiritismo. Descubra 5 maneiras práticas de exercitar a benevolência, a indulgência e o perdão nas suas relações diárias, transformando seu ambiente e a si mesmo.",
-    "cta": "Qual desses passos você vai praticar hoje? Comente aqui!",
-    "objetivo": "MOFU",
-    "pilar": "Reflexão Moral",
-    "responsavel": [
-      "E3",
-      "E4",
-      "E5"
-    ],
-    "brief": [
-      "Ícones representando cada passo (um aperto de mão, um ouvido, um coração).",
-      "Exemplos práticos em cada lâmina do carrossel.",
-      "Design limpo e didático."
-    ],
-    "metrica": "Comentários",
-    "status": "Aprovado"
-  },
-  {
-    "id": "9",
-    "date": "19/03/2026",
+    "id": "41",
+    "date": "06/01/2027",
     "canal": "Instagram",
     "formato": "Post Estático",
-    "hookA": "O que acontece depois da morte? A resposta do Espiritismo.",
-    "hookB": "A vida continua. Entenda a visão espírita sobre a imortalidade.",
-    "descricao": "Uma das perguntas mais fundamentais da humanidade respondida de forma clara e consoladora pela Doutrina Espírita. Uma arte que resume o conceito da passagem para o plano espiritual.",
-    "cta": "Essa mensagem trouxe paz ao seu coração? Compartilhe para que mais pessoas possam sentir o mesmo.",
+    "hookA": "Dia de Reis: o que a jornada dos magos ensina sobre busca espiritual?",
+    "hookB": "Você está disposto a seguir a sua estrela até o fim?",
+    "descricao": "A tradição do Dia de Reis celebra a jornada dos magos em busca do Menino Jesus. Alegoricamente, eles representam a busca sincera pela verdade, que não se intimida com a distância nem com obstáculos.\n\nNo Espiritismo, essa busca é permanente. Allan Kardec afirma em O Evangelho segundo o Espiritismo que a fé raciocinada é aquela que examina e compreende. Seguir a própria estrela é cultivar a consciência e agir com coerência.\n\nQue este dia inspire uma jornada de estudo e prática, sem pressa, mas sem desistir.\n\n#DiaDeReis #Espiritismo #FéRaciocinada #SaberEspírita",
+    "cta": "Compartilhe esta reflexão com quem está em busca de sentido.",
     "objetivo": "TOFU",
-    "pilar": "Educação Espírita",
+    "pilar": "Reflexão Moral",
     "responsavel": [
+      "E1",
       "E3",
       "E4"
     ],
     "brief": [
-      "Arte simbólica: uma porta se abrindo para uma luz intensa.",
-      "Paleta de cores que transmita esperança (branco, azul claro, dourado).",
-      "Frase curta e impactante de 'O Livro dos Espíritos'."
+      "Fundo off-white com ilustração editorial minimalista de uma estrela em verde-sálvia, sem clipart.",
+      "Título em Playfair Display verde-musgo e texto em Source Serif 4, com amplo espaçamento.",
+      "Composição limpa e arejada, com foco na legibilidade para o público 45+."
     ],
     "metrica": "Compartilhamentos",
-    "status": "Publicado"
+    "status": "Programado",
+    "productionKit": {
+      "selectedHook": "B",
+      "hookText": "Você está disposto a seguir a sua estrela até o fim?",
+      "tool": "BestContent Social",
+      "promptBestContent": "Siga estritamente o Brand Kit oficial da marca. Formato: post estático para Feed Instagram, proporção 4:5 (1080x1350px). Composição única e limpa, com alto contraste e amplo respiro para leitura confortável.\n\nArte principal:\nVocê está disposto a seguir a sua *estrela* até o fim?\n\nAlegoricamente, os magos do Dia de Reis representam a busca sincera pela verdade — jornada que não se intimida com a distância nem com os obstáculos. No Espiritismo, essa busca é permanente: fé raciocinada é examinar e compreender.",
+      "slides": [
+        {
+          "numero": 1,
+          "titulo": "Arte principal",
+          "texto": "Você está disposto a seguir a sua *estrela* até o fim?\n\nAlegoricamente, os magos do Dia de Reis representam a busca sincera pela verdade — jornada que não se intimida com a distância nem com os obstáculos. No Espiritismo, essa busca é permanente: fé raciocinada é examinar e compreender.",
+          "visual": "Composição única em fundo creme/off-white uniforme, com texto em verde-musgo muito escuro (carvão-oliva) de altíssimo contraste. Título em Playfair Display grande com a palavra 'estrela' em itálico; parágrafo em Source Serif 4, coluna única larga e entrelinha generosa. Aquarela botânica translúcida verde-sálvia e sombras macias de folhas à luz natural apenas nos cantos superior direito e inferior esquerdo, sem invadir o centro do texto. Numeração editorial discreta '01' em serifada fina acima do título."
+        }
+      ],
+      "promptImagem": "Fotografia editorial serena de uma estrela solitária e luminosa no céu em tons suaves de verde-musgo e sálvia, vista através de uma janela aberta com folhagem botânica desfocada em primeiro plano. Luz natural difusa de amanhecer, atmosfera contemplativa e silenciosa, paleta terrosa em verde-musgo, sálvia, bege e creme. Enquadramento limpo com amplo espaço negativo para texto, sem texto embutido, sem elementos fúnebres.",
+      "dicasDesign": [
+        "Mantenha o título do hook em corpo grande (Playfair Display) e o parágrafo explicativo com entrelinha generosa para leitores 45+.",
+        "Use apenas o itálico em 'estrela' como destaque tipográfico, preservando a frase exata do hook.",
+        "Garanta contraste alto entre o texto carvão-oliva e o fundo creme/off-white, evitando tons claros de verde para o corpo do texto.",
+        "Reserve os cantos superior direito e inferior esquerdo para a aquarela botânica e as sombras de luz natural, mantendo o centro livre para leitura."
+      ],
+      "generatedAt": "2026-12-30T20:13:08.422Z"
+    }
   },
   {
-    "id": "10",
-    "date": "21/03/2026",
-    "canal": "Instagram",
-    "formato": "Reels",
-    "hookA": "Estudo solto vs. Estudo estruturado: qual a diferença?",
-    "hookB": "Você estuda Espiritismo do jeito certo?",
-    "descricao": "Compare os benefícios de ter uma trilha de estudos organizada (como a do nosso app) versus ler conteúdos aleatórios. Mostre como um método acelera o aprendizado e aprofunda a compreensão.",
-    "cta": "Quer organizar seus estudos? Conheça as trilhas do app Saber Espírita. Link na bio.",
-    "objetivo": "BOFU",
-    "pilar": "Produto/App",
-    "responsavel": [
-      "E1",
-      "E2",
-      "E3"
-    ],
-    "brief": [
-      "Formato dinâmico com 'antes e depois'.",
-      "Letreiros que destacam os benefícios do estudo estruturado.",
-      "Chamada clara para o app no final."
-    ],
-    "metrica": "Cliques no link da bio",
-    "status": "Aprovado"
-  },
-  {
-    "id": "11",
-    "date": "24/03/2026",
+    "id": "42",
+    "date": "08/01/2027",
     "canal": "Instagram",
     "formato": "Carrossel",
-    "hookA": "Erro comum sobre reencarnação que você precisa saber.",
-    "hookB": "Reencarnação não é castigo. É oportunidade.",
-    "descricao": "Desmistifique a ideia de que a reencarnação é uma punição. Explique o conceito de provas e expiações como oportunidades de aprendizado e evolução, com base na justiça e no amor de Deus.",
-    "cta": "Fez sentido para você? Salve para não esquecer e compartilhe para esclarecer outras pessoas.",
-    "objetivo": "TOFU",
-    "pilar": "Educação Espírita",
-    "responsavel": [
-      "E3",
-      "E4",
-      "E5"
-    ],
-    "brief": [
-      "Design de 'mito vs. verdade'.",
-      "Use ícones de 'X' e 'check' para ilustrar.",
-      "Linguagem simples e direta para desfazer a confusão."
-    ],
-    "metrica": "Salvamentos",
-    "status": "Aprovado"
-  },
-  {
-    "id": "12",
-    "date": "26/03/2026",
-    "canal": "Instagram",
-    "formato": "Stories",
-    "hookA": "Depoimento de quem usa o app.",
-    "hookB": "Veja como o Saber Espírita está transformando vidas.",
-    "descricao": "Compartilhe um depoimento anônimo de um usuário, destacando como o app ajudou em sua jornada de estudo e reflexão. Use prints (com permissão e anonimizados) ou transforme o texto em uma arte.",
-    "cta": "Quer ter sua história compartilhada? Mande um DM pra gente!",
-    "objetivo": "BOFU",
-    "pilar": "Prova e Autoridade",
-    "responsavel": [
-      "E2",
-      "E5"
-    ],
-    "brief": [
-      "Print do depoimento com design que preserva a identidade visual.",
-      "Destaque para a frase mais impactante do depoimento.",
-      "CTA que incentiva o envio de mais histórias."
-    ],
-    "metrica": "Respostas ao Story",
-    "status": "Aprovado"
-  },
-  {
-    "id": "13",
-    "date": "28/03/2026",
-    "canal": "Instagram",
-    "formato": "Reels",
-    "hookA": "1 conceito em 60 segundos: Lei de Causa e Efeito.",
-    "hookB": "A sua vida hoje é resultado das suas escolhas de ontem.",
-    "descricao": "Explique de forma rápida e didática o que é a Lei de Ação e Reação, mostrando que somos construtores do nosso próprio destino. Use exemplos do cotidiano para facilitar a compreensão.",
-    "cta": "Para cada ação, uma reação. Reflita sobre isso.",
-    "objetivo": "TOFU",
-    "pilar": "Educação Espírita",
-    "responsavel": [
-      "E2",
-      "E3",
-      "E4"
-    ],
-    "brief": [
-      "Vídeo dinâmico com transições rápidas.",
-      "Legendas grandes e animadas.",
-      "Use um cronômetro na tela para criar senso de urgência."
-    ],
-    "metrica": "Visualizações de vídeo (retenção)",
-    "status": "Aprovado"
-  },
-  {
-    "id": "14",
-    "date": "31/03/2026",
-    "canal": "Instagram",
-    "formato": "Carrossel",
-    "hookA": "Como o estudo organizado pode acelerar sua evolução moral?",
-    "hookB": "Não basta estudar, é preciso aplicar. Veja como.",
-    "descricao": "Fechamento do mês conectando o pilar de estudo com o de reflexão moral. Mostre como o conhecimento adquirido através do estudo estruturado se transforma em ferramenta para a reforma íntima no dia a dia.",
-    "cta": "Pronto para transformar sua vida pelo estudo? Baixe o app Saber Espírita e comece sua jornada.",
-    "objetivo": "MOFU",
-    "pilar": "Estudo Doutrinário",
-    "responsavel": [
-      "E1",
-      "E3",
-      "E4"
-    ],
-    "brief": [
-      "Conexão visual entre 'livro' e 'coração' ou 'mente' e 'ações'.",
-      "Frases que conectem teoria e prática.",
-      "Destaque para as funcionalidades do app que auxiliam nessa jornada."
-    ],
-    "metrica": "Cliques no link da bio",
-    "status": "Aprovado"
-  },
-  {
-    "id": "15",
-    "date": "18/04/2026",
-    "canal": "Instagram",
-    "formato": "Carrossel",
-    "hookA": "5 princípios que todo espírita deveria revisitar antes de estudar",
-    "hookB": "Você estuda Espiritismo ou só lê frases? Comece por aqui ↓",
-    "descricao": "Começar no Espiritismo pode parecer desafiador. São tantos conceitos, obras, interpretações... Por onde começar? Pelos fundamentos. Kardec estruturou a Doutrina sobre pilares racionais que, quando bem compreendidos, tornam todo o resto claro. Hoje separamos 5 princípios essenciais que funcionam como \"chave de leitura\" para qualquer estudo espírita. Salve este carrossel. Ele será útil mais vezes do que você imagina. 📖 #SaberEspirita #EstudoEspirita #Kardec",
-    "cta": "Qual desses princípios você sente que precisa aprofundar mais? Comente abaixo 👇",
+    "hookA": "O que acontece com o espírito durante o sono?",
+    "hookB": "Sonhos são apenas fruto do cérebro?",
+    "descricao": "Durante o sono, o espírito pode se emancipar parcialmente do corpo e entrar em contato com outros espíritos. Isso não é fantasia: é o que a Doutrina Espírita chama de emancipação da alma.\n\nEm O Livro dos Espíritos (q. 402), Kardec explica que o sono liberta o espírito da matéria, permitindo-lhe visitar outros mundos e reencontrar afetos. Os sonhos, muitas vezes, são vestígios dessas experiências.\n\nDeslize para compreender como isso ocorre e por que o estudo da mediunidade ilumina essa vivência.\n\n#EmancipaçãoDaAlma #Sono #Espiritismo #O Livro dos Espíritos #SaberEspírita",
+    "cta": "Salve este carrossel para reler antes de dormir e compartilhe com quem se interessa pelo tema.",
     "objetivo": "TOFU",
     "pilar": "Estudo Doutrinário",
     "responsavel": [
@@ -348,128 +263,220 @@
       "E4"
     ],
     "brief": [
-      "Fundo em degradê azul profundo para dourado suave",
-      "Ícone de livro aberto no card 1",
-      "Tipografia serifada elegante para títulos",
-      "Elemento gráfico circular envolvendo cada número",
-      "Luz emanando do centro nos cards 2-6"
+      "Slide 1 com fundo verde-musgo e título em Playfair Display branco; slides seguintes em off-white.",
+      "Uso de diagrama simples em verde-sálvia mostrando corpo e espírito durante o sono, sem ícones genéricos.",
+      "Citação final de O Livro dos Espíritos em destaque, com tipografia Source Serif 4."
     ],
     "metrica": "Salvamentos",
-    "status": "Programado"
+    "status": "Programado",
+    "productionKit": {
+      "selectedHook": "B",
+      "hookText": "Sonhos são apenas fruto do cérebro?",
+      "tool": "BestContent Social",
+      "promptBestContent": "Siga estritamente o Brand Kit oficial da marca. Formato: carrossel editorial 4:5 (1080x1350px). Mantenha o mesmo fundo claro uniforme em todos os slides internos (sem alternar claro/escuro), texto em coluna única com fonte grande e alto contraste, sem layout em 2 colunas e sem ícones de clipart.\n\nSlide 1 (Capa): Sonhos são apenas fruto do *cérebro*?\n\nSlide 2 (01): O Que Dizem os Espíritos\nO sono liberta parcialmente o Espírito do corpo, permitindo-lhe visitar outros mundos e reencontrar afetos.\n\nOs sonhos são vestígios dessas experiências reais, não meras produções cerebrais.\n\nSlide 3 (02): Emancipação da Alma\nDurante o sono, a alma se emancipa parcialmente dos laços materiais, conforme ensina a Doutrina Espírita.\n\nEssa liberdade permite contatos espirituais que a consciência desperta raramente percebe.\n\nSlide 4 (03): O Que a Codificação Ensina\nAllan Kardec, em O Livro dos Espíritos (q. 402), explica que o sono liberta o Espírito da matéria.\n\nEssa emancipação não é fantasia: é lei natural da alma, estudada com rigor.\n\nSlide 5 (04): Sonhos e Mediunidade\nA mediunidade ilumina essa vivência: o sonho pode ser uma porta para a percepção espiritual.\n\nCompreender a emancipação da alma ajuda a discernir experiências reais de simples fantasias.\n\nSlide 6 (05): Aplicação Prática\nAntes de dormir, cultive pensamentos elevados e preces serenas, pois o Espírito se liberta parcialmente.\n\nAo despertar, registre sonhos significativos: eles podem conter vestígios de encontros espirituais.\n\nSlide 7 (Fechamento): Salve este carrossel para reler antes de dormir e compartilhe com quem se interessa pelo tema.",
+      "slides": [
+        {
+          "numero": 1,
+          "titulo": "Capa",
+          "texto": "Sonhos são apenas fruto do *cérebro*?",
+          "visual": "Fotografia editorial serena em tons verde-musgo/sálvia com leve escurecimento para contraste; tipografia Playfair Display em off-white, com a palavra 'cérebro' em itálico. Composição limpa, sem elementos extras."
+        },
+        {
+          "numero": 2,
+          "titulo": "O Que Dizem os Espíritos",
+          "texto": "O sono liberta parcialmente o Espírito do corpo, permitindo-lhe visitar outros mundos e reencontrar afetos.\n\nOs sonhos são vestígios dessas experiências reais, não meras produções cerebrais.",
+          "visual": "Fundo creme/off-white uniforme; numeração editorial '01' em serifada fina acima do título; folhagem botânica em aquarela translúcida verde-sálvia e sombras suaves de luz natural nos cantos superior direito e inferior esquerdo; texto em verde-musgo muito escuro, coluna única larga."
+        },
+        {
+          "numero": 3,
+          "titulo": "Emancipação da Alma",
+          "texto": "Durante o sono, a alma se emancipa parcialmente dos laços materiais, conforme ensina a Doutrina Espírita.\n\nEssa liberdade permite contatos espirituais que a consciência desperta raramente percebe.",
+          "visual": "Fundo creme/off-white uniforme; numeração editorial '02'; folhagem botânica em aquarela translúcida verde-sálvia e sombras suaves de luz natural nos cantos opostos; texto em verde-musgo muito escuro, coluna única larga."
+        },
+        {
+          "numero": 4,
+          "titulo": "O Que a Codificação Ensina",
+          "texto": "Allan Kardec, em O Livro dos Espíritos (q. 402), explica que o sono liberta o Espírito da matéria.\n\nEssa emancipação não é fantasia: é lei natural da alma, estudada com rigor.",
+          "visual": "Fundo creme/off-white uniforme; numeração editorial '03'; folhagem botânica em aquarela translúcida verde-sálvia e sombras suaves de luz natural nos cantos superior direito e inferior esquerdo; texto em verde-musgo muito escuro, coluna única larga. Pequeno rótulo superior em caixa alta: 'O LIVRO DOS ESPÍRITOS · QUESTÃO 402'."
+        },
+        {
+          "numero": 5,
+          "titulo": "Sonhos e Mediunidade",
+          "texto": "A mediunidade ilumina essa vivência: o sonho pode ser uma porta para a percepção espiritual.\n\nCompreender a emancipação da alma ajuda a discernir experiências reais de simples fantasias.",
+          "visual": "Fundo creme/off-white uniforme; numeração editorial '04'; folhagem botânica em aquarela translúcida verde-sálvia e sombras suaves de luz natural nos cantos opostos; texto em verde-musgo muito escuro, coluna única larga."
+        },
+        {
+          "numero": 6,
+          "titulo": "Aplicação Prática",
+          "texto": "Antes de dormir, cultive pensamentos elevados e preces serenas, pois o Espírito se liberta parcialmente.\n\nAo despertar, registre sonhos significativos: eles podem conter vestígios de encontros espirituais.",
+          "visual": "Fundo creme/off-white uniforme; numeração editorial '05'; folhagem botânica em aquarela translúcida verde-sálvia e sombras suaves de luz natural nos cantos superior direito e inferior esquerdo; texto em verde-musgo muito escuro, coluna única larga."
+        },
+        {
+          "numero": 7,
+          "titulo": "Fechamento",
+          "texto": "Salve este carrossel para reler antes de dormir e compartilhe com quem se interessa pelo tema.",
+          "visual": "Fotografia editorial serena em tons verde-musgo/sálvia com leve escurecimento para contraste; tipografia off-white em Playfair Display e Source Serif 4; assinatura da marca integrada ao rodapé, sem caixas adicionais."
+        }
+      ],
+      "promptImagem": "Fotografia editorial serena de uma janela aberta para um amanhecer suave, com cortina leve e folhagem botânica em primeiro plano, em tons de verde-musgo, sálvia, bege e creme. Luz natural difusa e acolhedora, com sombras macias de folhas projetadas na parede. Composição limpa com espaço negativo para texto, enquadramento que transmite paz e introspecção, sem elementos fúnebres ou melancólicos. Paleta terrosa e orgânica, sem texto embutido.",
+      "dicasDesign": [
+        "Mantenha o texto em coluna única com fonte grande (mínimo 18pt) e alto contraste entre o verde-musgo escuro e o fundo creme para leitores 45+ e com baixa visão.",
+        "Evite alternar fundos entre slides internos: a uniformidade visual reduz o esforço cognitivo e melhora a experiência de leitura.",
+        "Use a numeração editorial em serifada fina como elemento de ritmo visual, sem setas ou ícones genéricos que poluam a composição."
+      ],
+      "generatedAt": "2026-12-30T20:32:25.954Z"
+    }
   },
   {
-    "id": "16",
-    "date": "19/04/2026",
-    "canal": "Instagram",
-    "formato": "Reels",
-    "hookA": "1 minuto que vai mudar como você enfrenta seus problemas hoje",
-    "hookB": "O Espiritismo tem uma resposta racional para sua angústia. Escute:",
-    "descricao": "A Doutrina Espírita nos convida a uma mudança radical de perspectiva. O sofrimento, quando compreendido como instrumento de evolução, deixa de ser fardo e se torna professor. No Evangelho segundo o Espiritismo, Kardec dedica um capítulo inteiro às \"Bem-aventuranças dos Aflitos\". Não é consolo vazio — é convite à reflexão ativa. Como você tem olhado para suas dores? #ReflexaoEspirita #ConsoloRacional #SaberEspirita",
-    "cta": "Compartilhe com alguém que precisa ouvir isso hoje 🤍",
-    "objetivo": "TOFU",
-    "pilar": "Prece e Consolo",
-    "responsavel": [
-      "E1",
-      "E2",
-      "E3",
-      "E4"
-    ],
-    "brief": [
-      "Paleta: tons suaves de azul e branco",
-      "Iluminação natural difusa",
-      "Planos fechados no livro e nas mãos",
-      "Trilha sonora instrumental serena (piano)",
-      "Sem rostos completos — foco nos gestos"
-    ],
-    "metrica": "Retenção de vídeo (>50%)",
-    "status": "Aprovado"
-  },
-  {
-    "id": "17",
-    "date": "21/04/2026",
+    "id": "43",
+    "date": "09/01/2027",
     "canal": "Instagram",
     "formato": "Post Estático",
-    "hookA": "Tiradentes morreu por liberdade. Você sabe por qual liberdade sua alma luta?",
-    "hookB": "21 de abril: uma data que fala sobre coragem. Inclusive a sua.",
-    "descricao": "Hoje o Brasil lembra Tiradentes e seu ideal de liberdade política. O Espiritismo nos convida a pensar em uma liberdade ainda mais profunda: a liberdade moral. De que adianta ser livre exteriormente se somos escravos do orgulho, do egoísmo, do ignorância? A verdadeira independência começa dentro. E se constrói com autoconhecimento, estudo e reforma íntima. Que este 21 de abril nos inspire a lutar pela liberdade que realmente importa. 🕊️ #Tiradentes #LiberdadeMoral #Espiritismo #SaberEspirita",
-    "cta": "Toque no link da bio e comece sua jornada de liberdade interior com nosso app 📲",
-    "objetivo": "MOFU",
+    "hookA": "O que você faria se soubesse que tem uma missão?",
+    "hookB": "Você já se perguntou qual é o seu propósito espiritual?",
+    "descricao": "Muitos buscam um propósito grandioso, mas a Doutrina Espírita ensina que a missão começa no cotidiano: nas pequenas escolhas, na forma como tratamos o próximo, na responsabilidade com os nossos talentos.\n\nEm O Livro dos Espíritos (q. 537), Kardec aborda a missão de cada um como um compromisso com o bem. Não se trata de grandiosidade, mas de fidelidade ao que já sabemos ser correto.\n\nReflita: qual é a sua missão hoje? Talvez ela esteja mais perto do que imagina.\n\n#Propósito #MissãoEspiritual #Espiritismo #Reflexão #SaberEspírita",
+    "cta": "Salve este post e reflita sobre a sua missão diária.",
+    "objetivo": "TOFU",
     "pilar": "Reflexão Moral",
     "responsavel": [
       "E1",
       "E3",
-      "E5"
+      "E4"
     ],
     "brief": [
-      "Inspiração visual: Serra do Curral/Ouro Preto estilizada",
-      "Cor: azul profundo com toque dourado na tipografia",
-      "Texto centralizado com hierarquia clara",
-      "Moldura sutil em linhas geométricas",
-      "Efeito de luz emanando do texto"
+      "Fundo bege com tipografia Playfair Display em verde-musgo para o título e Source Serif 4 para o texto.",
+      "Imagem editorial suave de mãos em gesto de cuidado ou luz natural, em harmonia com a paleta.",
+      "Layout arejado com bastante espaço em branco e hierarquia visual clara."
     ],
-    "metrica": "Cliques no link da bio",
-    "status": "Produzido"
+    "metrica": "Salvamentos",
+    "status": "Programado",
+    "productionKit": {
+      "selectedHook": "B",
+      "hookText": "Você já se perguntou qual é o seu propósito espiritual?",
+      "tool": "BestContent Social",
+      "promptBestContent": "Siga estritamente o Brand Kit oficial da marca. Formato: post estático 4:5 (1080x1350px). Mantenha fundo creme/off-white uniforme com texto em verde-musgo quase preto de alto contraste, coluna única larga e fonte grande, sem layout em 2 colunas e sem ícones de clipart.\n\nArte principal: título editorial grande em Playfair Display com a frase exata \"Você já se perguntou qual é o seu *propósito* espiritual?\" (apenas a palavra propósito em itálico). Abaixo, em Source Serif 4, parágrafo curto: \"A Doutrina Espírita ensina que a missão começa no cotidiano: nas pequenas escolhas, na forma como tratamos o próximo e na responsabilidade com os nossos talentos.\"",
+      "slides": [
+        {
+          "numero": 1,
+          "titulo": "Arte principal",
+          "texto": "Você já se perguntou qual é o seu *propósito* espiritual?\n\nA Doutrina Espírita ensina que a missão começa no cotidiano: nas pequenas escolhas, na forma como tratamos o próximo e na responsabilidade com os nossos talentos.",
+          "visual": "Composição única e limpa em fundo creme/off-white uniforme, com o título editorial grande em verde-musgo quase preto (Playfair Display, com a palavra 'propósito' em itálico) e o parágrafo curto em Source Serif 4, coluna única larga e muito respiro. Cantos superior direito e inferior esquerdo com folhagem botânica translúcida em aquarela verde-sálvia e sombras macias de luz natural, sem invadir o centro do texto."
+        }
+      ],
+      "promptImagem": "Fotografia editorial serena em tons de verde-musgo, sálvia, bege e creme: um caminho de terra discreto atravessando um jardim tranquilo ao amanhecer, com folhas úmidas e luz natural suave filtrada entre árvores, sugerindo jornada interior e propósito cotidiano. Enquadramento limpo com área de respiro para texto, profundidade de campo suave, atmosfera acolhedora e contemplativa, sem texto embutido e sem elementos fúnebres.",
+      "dicasDesign": [
+        "Mantenha o título do hook em corpo grande e com itálico apenas em 'propósito' para criar ênfase sem comprometer a leitura.",
+        "Use alto contraste entre o texto verde-musgo quase preto e o fundo creme/off-white, com entrelinha generosa para leitores 45–65+.",
+        "Reserve bastante espaço em branco ao redor do texto e deixe a folhagem botânica apenas nos cantos, sem cruzar a área de leitura."
+      ],
+      "generatedAt": "2026-12-30T20:49:55.825Z"
+    }
   },
   {
-    "id": "18",
-    "date": "22/04/2026",
-    "canal": "Instagram",
-    "formato": "Stories",
-    "hookA": "Quiz rápido: você conhece mesmo O Livro dos Espíritos?",
-    "hookB": "3 perguntas que revelam se você estuda ou só repete frases prontas",
-    "descricao": "**Card 1:** Enquete — \"O Livro dos Espíritos foi publicado em:\" (1857 / 1900 / 1945) **Card 2:** Resposta correta revelada: 1857. Curiosidade: Kardec levou 2 anos organizando as 1.019 perguntas. **Card 3:** Quiz — \"Quantas partes tem a obra?\" (3 / 4 / 5) **Card 4:** Resposta: 4 partes — Causas Primeiras, Mundo Espírita, Leis Morais, Esperanças e Consolações **Card 5:** \"Quer estudar com método?\" + Imagem do app + Link **Legenda nos stories:** Texto curto e direto em cada card, com tom de curiosidade amigável.",
-    "cta": "Arrase no quiz? Vem estudar com a gente → [Link do app]",
-    "objetivo": "MOFU",
-    "pilar": "Educação Espírita",
-    "responsavel": [
-      "E2",
-      "E5"
-    ],
-    "brief": [
-      "Fundo azul escuro consistente",
-      "Ícones simples (livro, lupa, check)",
-      "Fonte legível para mobile",
-      "Botões de interação nativos do Instagram",
-      "Logo sutil no último card"
-    ],
-    "metrica": "Taxa de conclusão dos stories (>60%)",
-    "status": "Em aprovação"
-  },
-  {
-    "id": "19",
-    "date": "24/04/2026",
+    "id": "44",
+    "date": "11/01/2027",
     "canal": "Instagram",
     "formato": "Carrossel",
-    "hookA": "A prece mais poderosa não é a que você decora. É esta:",
-    "hookB": "Você reza ou só repete palavras? A diferença está aqui ↓",
-    "descricao": "Kardec, em O Evangelho segundo o Espiritismo (cap. XXVII), nos ensina que a prece é ato de sintonia, não de barganha. Não se trata de convencer Deus a fazer nossa vontade, mas de alinhar nossa vontade à Sua Lei — que é justa, amorosa e perfeita. A prece espírita é simples, sincera e, acima de tudo, um diálogo da alma consigo mesma e com o Alto. Hoje te convidamos a experimentar esses três momentos. Comece agora mesmo, em silêncio. 🌿 #PreceEspirita #Consciencia #SaberEspirita",
-    "cta": "Salve este carrossel para sua prática diária de prece 📿",
+    "hookA": "Por que a Doutrina Espírita não tem dogmas?",
+    "hookB": "O que significa fé raciocinada na prática?",
+    "descricao": "O Espiritismo não impõe verdades: convida à reflexão. Allan Kardec, em O Evangelho segundo o Espiritismo, defende a fé raciocinada, que examina, questiona e compreende.\n\nIsso não significa ausência de convicção, mas liberdade de consciência. A Doutrina Espírita se apresenta como ciência de observação e filosofia moral, sempre aberta ao debate honesto e ao progresso.\n\nDeslize para entender como esse princípio se aplica ao estudo e à vida prática.\n\n#FéRaciocinada #Espiritismo #AllanKardec #Estudo #SaberEspírita",
+    "cta": "Compartilhe este carrossel com quem busca uma fé consciente.",
     "objetivo": "TOFU",
-    "pilar": "Prece e Consolo",
+    "pilar": "Educação Espírita",
     "responsavel": [
+      "E1",
       "E3",
-      "E4",
-      "E5"
+      "E4"
     ],
     "brief": [
-      "Fotografia minimalista: luz natural, janela, cortina leve",
-      "Tom azul suave e branco",
-      "Tipografia limpa, sem serifas pesadas",
-      "Ícones circulares para os 3 momentos",
-      "Efeito de luz suave nos cards 2-4"
+      "Slide 1 em verde-musgo com título em Playfair Display off-white; slides seguintes em off-white e bege.",
+      "Citações de Kardec em destaque com tipografia Source Serif 4 e aspas elegantes.",
+      "Fechamento com imagem editorial de livro aberto e luz natural, sem elementos gráficos infantis."
+    ],
+    "metrica": "Compartilhamentos",
+    "status": "Ideia"
+  },
+  {
+    "id": "45",
+    "date": "13/01/2027",
+    "canal": "Instagram",
+    "formato": "Carrossel",
+    "hookA": "Existe inferno eterno? O que Kardec realmente disse.",
+    "hookB": "Como conciliar justiça divina e misericórdia?",
+    "descricao": "A ideia de um inferno eterno para punir faltas passageiras sempre causou estranheza. Em O Céu e o Inferno, Allan Kardec apresenta uma visão mais coerente com a justiça e a misericórdia divinas: o sofrimento é temporário e educativo, nunca uma condenação sem fim.\n\nOs espíritos não são criados maus; são imperfeitos e perfectíveis. As penas são consequências naturais das escolhas, não castigos arbitrários. E a reencarnação oferece sempre novas oportunidades.\n\nDeslize para compreender essa visão que liberta do medo e convida à responsabilidade.\n\n#O Céu e o Inferno #JustiçaDivina #Espiritismo #AllanKardec #SaberEspírita",
+    "cta": "Salve este carrossel e compartilhe com quem teme a condenação eterna.",
+    "objetivo": "TOFU",
+    "pilar": "Estudo Doutrinário",
+    "responsavel": [
+      "E1",
+      "E3",
+      "E4"
+    ],
+    "brief": [
+      "Capa em verde-musgo com título em Playfair Display branco; slides internos em off-white e bege.",
+      "Uso de citações de O Céu e o Inferno em destaque, com tipografia Source Serif 4.",
+      "Imagem editorial suave de céu com luz natural, transmitindo serenidade e esperança."
+    ],
+    "metrica": "Compartilhamentos",
+    "status": "Ideia"
+  },
+  {
+    "id": "46",
+    "date": "15/01/2027",
+    "canal": "Instagram",
+    "formato": "Post Estático",
+    "hookA": "O que você faz com a culpa que sente?",
+    "hookB": "Culpa paralisante ou responsabilidade que liberta?",
+    "descricao": "A culpa pode nos aprisionar ou nos impulsionar. A Doutrina Espírita ensina que a responsabilidade moral é real, mas não deve ser confundida com autoflagelação.\n\nEm O Livro dos Espíritos (q. 766), Kardec aborda o arrependimento como passo necessário para a reparação. Arrepender-se é reconhecer o erro e buscar corrigi-lo, sem se entregar ao remorso estéril.\n\nTransforme a culpa em aprendizado e ação. O passado não pode ser mudado, mas o futuro se constrói agora.\n\n#Culpa #ResponsabilidadeMoral #Espiritismo #Reflexão #SaberEspírita",
+    "cta": "Salve este post para lembrar: culpa sem ação não transforma.",
+    "objetivo": "TOFU",
+    "pilar": "Reflexão Moral",
+    "responsavel": [
+      "E1",
+      "E3",
+      "E4"
+    ],
+    "brief": [
+      "Fundo off-white com tipografia Playfair Display em verde-musgo e texto em Source Serif 4.",
+      "Elemento visual sutil: uma balança estilizada em verde-sálvia, simbolizando equilíbrio entre culpa e responsabilidade.",
+      "Layout limpo e arejado, com alto contraste e hierarquia visual clara."
     ],
     "metrica": "Salvamentos",
     "status": "Ideia"
   },
   {
-    "id": "20",
-    "date": "25/04/2026",
+    "id": "47",
+    "date": "16/01/2027",
     "canal": "Instagram",
-    "formato": "Reels",
-    "hookA": "O erro que todo iniciante comete ao estudar mediunidade",
-    "hookB": "Mediunidade não é poder. É responsabilidade. Entenda em 40 segundos:",
-    "descricao": "O Livro dos Médiuns é claro: a mediunidade não escolhe os \"especiais\". Ela é inerente à constituição humana. O que varia é o tipo, a intensidade e, sobretudo, o uso moral que fazemos dela. Antes de querer \"desenvolver\", é preciso querer \"compreender\". E compreender exige estudo sério, não curiosidade vazia. Está no caminho certo? 📚 #Mediunidade #EstudoSerio #SaberEspirita",
-    "cta": "Quer estudar mediunidade com método? Link do app na bio 🔗",
+    "formato": "Carrossel",
+    "hookA": "O que são os 'demônios' na visão espírita?",
+    "hookB": "Existem espíritos criados para o mal?",
+    "descricao": "A figura do demônio assombra a cultura ocidental, mas o Espiritismo oferece uma explicação racional: não existem espíritos criados maus. Todos são perfectíveis e caminham para o bem.\n\nEm O Livro dos Espíritos (q. 131), Kardec esclarece que os chamados 'demônios' são espíritos ainda imperfeitos, ignorantes ou atrasados. O mal é transitório e fruto da ignorância, não uma natureza definitiva.\n\nDeslize para compreender essa visão que desmistifica o medo e afirma a bondade divina.\n\n#Demônios #Espiritismo #AllanKardec #O Livro dos Espíritos #SaberEspírita",
+    "cta": "Compartilhe este carrossel com quem ainda teme o inferno e os demônios.",
+    "objetivo": "TOFU",
+    "pilar": "Educação Espírita",
+    "responsavel": [
+      "E1",
+      "E3",
+      "E4"
+    ],
+    "brief": [
+      "Slide 1 em verde-musgo com título em Playfair Display off-white; slides seguintes em off-white e bege.",
+      "Citações de O Livro dos Espíritos em destaque, com tipografia Source Serif 4.",
+      "Imagem editorial suave de luz natural atravessando nuvens, transmitindo esperança e clareza."
+    ],
+    "metrica": "Compartilhamentos",
+    "status": "Ideia"
+  },
+  {
+    "id": "48",
+    "date": "18/01/2027",
+    "canal": "Instagram",
+    "formato": "Carrossel",
+    "hookA": "O que é o fluido cósmico universal?",
+    "hookB": "Como o pensamento pode influenciar a matéria?",
+    "descricao": "O fluido cósmico universal é o elemento primordial que permeia todo o universo. Em A Gênese, Allan Kardec explica que ele é a matéria sutil a partir da qual os mundos e os corpos se formam, e que o pensamento age sobre ele.\n\nEssa lei natural ajuda a compreender fenômenos como a materialização, os passes e a influência espiritual. Nada é sobrenatural: tudo obedece a leis divinas.\n\nDeslize para entender como o fluido cósmico universal se relaciona com a vida espiritual e material.\n\n#FluidoCósmicoUniversal #A Gênese #Espiritismo #AllanKardec #SaberEspírita",
+    "cta": "Salve este carrossel para aprofundar seus estudos sobre as leis naturais.",
     "objetivo": "MOFU",
     "pilar": "Estudo Doutrinário",
     "responsavel": [
@@ -478,149 +485,22 @@
       "E4"
     ],
     "brief": [
-      "Fundo neutro, foco no livro",
-      "Transições limpas e suaves",
-      "Fonte bold para palavras-chave",
-      "Trilha sonora sutil, quase imperceptível",
-      "Paleta azul + branco"
+      "Capa em verde-musgo com título em Playfair Display branco; slides internos em off-white e bege.",
+      "Diagrama simples em verde-sálvia ilustrando a permeabilidade do fluido cósmico, sem clipart.",
+      "Citação de A Gênese em destaque, com tipografia Source Serif 4 e amplo espaçamento."
     ],
-    "metrica": "Compartilhamentos",
-    "status": "Em Produção"
-  },
-  {
-    "id": "21",
-    "date": "26/04/2026",
-    "canal": "Instagram",
-    "formato": "Post Estático",
-    "hookA": "O que você responderia se alguém perguntasse: 'Por que o Espiritismo?'",
-    "hookB": "Se você tivesse 30 segundos num elevador para explicar por que é espírita, o que diria?",
-    "descricao": "Não é sobre ter todas as respostas. É sobre aprender a fazer as perguntas certas. O Espiritismo nos oferece um método: observar, comparar, julgar com a razão e aplicar com o coração. Kardec não escreveu para convencer ninguém — escreveu para que cada um pudesse convencer a si mesmo, pelo estudo e pela experiência. E você? O que te trouxe até aqui? Conte nos comentários. Queremos conhecer sua história. 🤍 #FeRaciocinada #PorQueEspiritismo #SaberEspirita",
-    "cta": "Compartilhe com aquele amigo que vive perguntando por que você estuda isso 😉",
-    "objetivo": "TOFU",
-    "pilar": "Prova e Autoridade",
-    "responsavel": [
-      "E2",
-      "E3",
-      "E5"
-    ],
-    "brief": [
-      "Design clean, tipográfico",
-      "Paleta: azul profundo + dourado em destaque",
-      "Espaço em branco generoso",
-      "Moldura geométrica sutil",
-      "Sem imagens — força no texto"
-    ],
-    "metrica": "Comentários",
-    "status": "Aprovado"
-  },
-  {
-    "id": "22",
-    "date": "28/04/2026",
-    "canal": "Instagram",
-    "formato": "Carrossel",
-    "hookA": "Guia prático: como estudar O Livro dos Espíritos sem se perder",
-    "hookB": "Você tem O Livro dos Espíritos mas não sabe por onde começar? Salve isto:",
-    "descricao": "O Livro dos Espíritos não é um romance para ler correndo. É um compêndio filosófico para ser degustado. Muita gente desanima porque tenta \"ler tudo de uma vez\" e se perde nos conceitos. A chave é método. Pequenas doses diárias. Reflexão lenta. Aplicação prática. Guarde este carrossel. Ele vai te acompanhar por muito tempo. E se quiser um ajudante digital nessa jornada, o app Saber Espírita foi feito exatamente para isso. 📖✨ #EstudoMetodico #LivroDosEspiritos #SaberEspirita",
-    "cta": "Baixe o app e comece seu plano de estudo hoje 📲 Link na bio",
-    "objetivo": "BOFU",
-    "pilar": "Produto/App",
-    "responsavel": [
-      "E1",
-      "E3",
-      "E4"
-    ],
-    "brief": [
-      "Estilo \"guia prático\" — ícones de check ✅",
-      "Fundo claro com elementos em azul",
-      "Numeração clara dos passos",
-      "Mockup sutil do app no último card",
-      "Tipografia sem serifa para legibilidade"
-    ],
-    "metrica": "Cliques no link da bio + Instalações",
-    "status": "Aprovado"
-  },
-  {
-    "id": "23",
-    "date": "29/04/2026",
-    "canal": "Instagram",
-    "formato": "Stories",
-    "hookA": "Você sabia? Kardec não era o nome verdadeiro dele.",
-    "hookB": "Teste seus conhecimentos: qual era o nome de Allan Kardec antes do Espiritismo?",
-    "descricao": "Curta e didática, com tom de descoberta amigável.",
-    "cta": "Quer receber curiosidades diárias sobre a Doutrina? Baixe o app 📲",
-    "objetivo": "MOFU",
-    "pilar": "Educação Espírita",
-    "responsavel": [
-      "E2",
-      "E5"
-    ],
-    "brief": [
-      "Fundo azul escuro",
-      "Fonte grande para a pergunta",
-      "Ícone de lupa ou interrogação estilizada",
-      "Logo do Saber Espírita no último card",
-      "Consistência visual com stories anteriores"
-    ],
-    "metrica": "Participação na enquete",
+    "metrica": "Salvamentos",
     "status": "Ideia"
   },
   {
-    "id": "25",
-    "date": "05/05/2026",
+    "id": "49",
+    "date": "20/01/2027",
     "canal": "Instagram",
     "formato": "Post Estático",
-    "hookA": "O Espiritismo tem resposta para o que o mundo está vivendo agora.",
-    "hookB": "Em tempos de tanto ruído, o que a doutrina tem a dizer sobre o presente?",
-    "descricao": "Num mundo polarizado, acelerado e cheio de vozes disputando sua atenção, o Espiritismo não foge do presente — ele o ilumina.\n\nKardec não escreveu para o século XIX. Escreveu para quem busca compreender a existência com razão e fé.\n\nEste mês, vamos falar sobre temas que você vive hoje:\n— A psicografia como mercadoria\n— A política que divide casas e corações\n— Os canais espíritas que mais confundem do que ensinam\n— O que a doutrina diz sobre a regeneração do mundo\n\nEstudo sério. Reflexão honesta. Sem sensacionalismo.\n\n💡 Salve este post e acompanhe.\n\n#SaberEspirita #Espiritismo #FéRaciocinada #Kardec #EstudoEspirita #DoutrinaEspirita",
-    "cta": "Salve e acompanhe os próximos conteúdos deste mês.",
-    "objetivo": "TOFU",
-    "pilar": "Educação Espírita",
-    "responsavel": [
-      "E1",
-      "E3",
-      "E4"
-    ],
-    "brief": [
-      "Fundo azul profundo com tipografia elegante centralizada; título grande e sereno",
-      "Símbolo de luz difusa ao fundo (não religioso, abstrato — como claridade surgindo)",
-      "Paleta: azul profundo + dourado suave; sem imagens de pessoas ou ícones religiosos explícitos"
-    ],
-    "metrica": "Salvamentos",
-    "status": "Publicado"
-  },
-  {
-    "id": "26",
-    "date": "07/05/2026",
-    "canal": "Instagram",
-    "formato": "Carrossel",
-    "hookA": "A psicografia virou negócio. E isso é um problema doutrinário.",
-    "hookB": "Quando a mediunidade tem preço, o que diz o Espiritismo sobre isso?",
-    "descricao": "A psicografia é um dos fenômenos mais mal compreendidos — e mais explorados — do mundo espírita atual.\n\nEntre shows psicográficos, 'consultas com espíritos' pagas e influenciadores mediúnicos, a pergunta é séria:\n\nO que Kardec e os espíritos ensinaram sobre mediunidade e dinheiro?\n\n📖 Card 2 — O que é a psicografia segundo a doutrina\n📖 Card 3 — \"A mediunidade não é um privilégio, é uma missão\" (O Livro dos Médiuns)\n📖 Card 4 — Comercialização: o que os espíritos disseram sobre cobrar por médiuns\n📖 Card 5 — Como discernir entre prática séria e exploração\n📖 Card 6 — O que fazer quando você não sabe em quem confiar\n\nEstudar é a melhor defesa contra o engano.\n\n💡 Salve para consultar sempre que precisar.\n\n#Psicografia #Mediunidade #Espiritismo #Kardec #LivroDosMédiuns #SaberEspirita #FéRaciocinada",
-    "cta": "Salve este carrossel — você vai precisar dele numa conversa difícil.",
-    "objetivo": "TOFU",
-    "pilar": "Educação Espírita",
-    "responsavel": [
-      "E1",
-      "E3",
-      "E4"
-    ],
-    "brief": [
-      "Card capa: tipografia forte, pergunta em destaque, fundo claro com detalhe dourado",
-      "Cards internos: layout editorial limpo, citações de obras em destaque visual com referência bibliográfica",
-      "Último card: convite ao estudo com logo do Saber Espírita e CTA de salvamento"
-    ],
-    "metrica": "Salvamentos",
-    "status": "Publicado"
-  },
-  {
-    "id": "28",
-    "date": "12/05/2026",
-    "canal": "Instagram",
-    "formato": "Carrossel",
-    "hookA": "Espiritismo e política: a doutrina tem posição — mas não é a que você pensa.",
-    "hookB": "Você já viu espíritas brigando por política. Mas o que Kardec diria sobre isso?",
-    "descricao": "A polarização política está dentro dos centros espíritas. Está nos grupos de família. Está nos comentários de perfis da doutrina.\n\nE muita gente usa o Espiritismo para justificar seu lado.\n\nMas e se a doutrina não for de esquerda nem de direita — e for de algo muito mais exigente?\n\n📖 Card 2 — O que o Espiritismo diz sobre política e moral\n📖 Card 3 — \"A fraternidade acima das opiniões\" — base doutrinária\n📖 Card 4 — Quando o espírita usa a doutrina como arma política\n📖 Card 5 — O que é responsabilidade moral no contexto social segundo Kardec\n📖 Card 6 — Como manter coerência espírita num mundo polarizado\n\nA doutrina não é muda diante do mundo. Mas ela fala de um lugar diferente.\n\n💡 Salve e reflita.\n\n#EspiritismoEPolítica #Polarização #FraternidadeUniversal #Kardec #SaberEspirita #MoralEspirita #Espiritismo",
-    "cta": "Salve este carrossel antes de entrar no próximo debate.",
+    "hookA": "Como perdoar sem compactuar com o erro?",
+    "hookB": "Perdão maduro: o que a Doutrina Espírita ensina?",
+    "descricao": "Perdoar não é esquecer nem concordar com o mal. É libertar-se do ressentimento e desejar o bem do outro, sem abrir mão da justiça.\n\nAllan Kardec, em O Evangelho segundo o Espiritismo, ensina que o perdão é uma das maiores expressões de caridade moral. Ele não anula a responsabilidade, mas cura a alma de quem perdoa.\n\nReflita: quem você precisa perdoar hoje para se libertar?\n\n#Perdão #CaridadeMoral #Espiritismo #Reflexão #SaberEspírita",
+    "cta": "Compartilhe esta reflexão com alguém que precisa ouvir sobre perdão.",
     "objetivo": "TOFU",
     "pilar": "Reflexão Moral",
     "responsavel": [
@@ -629,46 +509,22 @@
       "E4"
     ],
     "brief": [
-      "Capa com contraste visual forte: duas direções opostas convergindo para um ponto central de luz",
-      "Cards internos with diagramação clara, citações referenciadas e linguagem objetiva sem partido",
-      "Paleta neutra: azul profundo e cinza — evitar vermelho ou qualquer cor com conotação política"
-    ],
-    "metrica": "Salvamentos",
-    "status": "Em Produção"
-  },
-  {
-    "id": "29",
-    "date": "14/05/2026",
-    "canal": "Instagram",
-    "formato": "Reels",
-    "hookA": "Tem um canal espírita que você segue que pode estar te enganando.",
-    "hookB": "Como saber se o conteúdo espírita que você consome é sério — ou é espetáculo?",
-    "descricao": "O crescimento de canais espíritas no YouTube e Instagram é real. Mas nem todo conteúdo espírita é doutrina séria.\n\nAlguns confundem. Outros lucram com o medo. Outros misturam tudo.\n\nComo discernir?\n\n🎬 Neste Reel: 3 perguntas rápidas para avaliar qualquer canal espírita que você acompanha.\n\nNão estamos apontando nomes — estamos te dando ferramentas para pensar por conta própria.\n\nIsso é fé raciocinada.\n\n💡 Salve e compartilhe com alguém que precisa ouvir isso.\n\n#Espiritismo #Discernimento #CanaisEspiritistas #FéRaciocinada #SaberEspirita #Kardec #EstudoEspirita",
-    "cta": "Compartilhe com alguém que acompanha muito canal espírita por aí.",
-    "objetivo": "TOFU",
-    "pilar": "Educação Espírita",
-    "responsavel": [
-      "E1",
-      "E3",
-      "E4"
-    ],
-    "brief": [
-      "Reel simples: texto animado sobre fundo escuro, ritmo de leitura lento e sereno",
-      "Sem apresentador em vídeo — apenas texto em movimento com trilha instrumental suave",
-      "Produção CapCut: 3 telas com pergunta + resposta curta; duração máxima 45s"
+      "Fundo bege com tipografia Playfair Display em verde-musgo e texto em Source Serif 4.",
+      "Imagem editorial suave de mãos se abrindo em luz natural, simbolizando libertação.",
+      "Layout limpo e arejado, com alto contraste e hierarquia visual clara."
     ],
     "metrica": "Compartilhamentos",
-    "status": "Programado"
+    "status": "Ideia"
   },
   {
-    "id": "30",
-    "date": "16/05/2026",
+    "id": "50",
+    "date": "22/01/2027",
     "canal": "Instagram",
     "formato": "Carrossel",
-    "hookA": "2026, regeneração do mundo e o que Kardec realmente disse sobre isso.",
-    "hookB": "Você já ouviu falar na 'data limite' da regeneração. Mas o que a doutrina diz de verdade?",
-    "descricao": "Nos últimos anos, cresceu muito a circulação de datas, profecias e 'revelações' sobre a regeneração do mundo — e muitas delas usam o nome do Espiritismo.\n\nMas o que Kardec e os espíritos ensinaram, de fato, sobre o Planeta Terra como mundo de regeneração?\n\n📖 Card 2 — O que é a regeneração segundo A Gênese e O Livro dos Espíritos\n📖 Card 3 — \"Não há prazo: há processo\" — o que a doutrina diz sobre datas\n📖 Card 4 — Mundos de expiação, regeneração e felicidade: onde estamos?\n📖 Card 5 — Por que profecias com datas específicas contradizem a doutrina\n📖 Card 6 — Como estudar esse tema with seriedade e sem ansiedade\n\nA regeneração é real na doutrina. Mas ela não cabe em profecia de Instagram.\n\n💡 Salve — este é um dos temas mais distorcidos do mundo espírita.\n\n#RegeneraçãoDoMundo #Espiritismo #AGênese #Kardec #SaberEspirita #ProfeciasEspiritismo #LivroDosEspíritos",
-    "cta": "Salve e compartilhe com quem anda ansioso com essas profecias.",
+    "hookA": "O que a Doutrina Espírita diz sobre a escolha das provas?",
+    "hookB": "Antes de reencarnar, escolhemos nossos desafios?",
+    "descricao": "Antes de reencarnar, o espírito escolhe, em consciência, as provas que enfrentará. Essa é uma das afirmações mais profundas de O Livro dos Espíritos (q. 258).\n\nLonge de ser fatalismo, trata-se de responsabilidade e aprendizado. As dificuldades não são castigos arbitrários, mas oportunidades de evolução, escolhidas com o auxílio de espíritos benfeitores.\n\nDeslize para compreender como essa visão dá sentido às lutas cotidianas.\n\n#EscolhaDasProvas #Reencarnação #Espiritismo #AllanKardec #SaberEspírita",
+    "cta": "Salve este carrossel para refletir sobre seus desafios atuais.",
     "objetivo": "TOFU",
     "pilar": "Estudo Doutrinário",
     "responsavel": [
@@ -677,71 +533,23 @@
       "E4"
     ],
     "brief": [
-      "Capa com visual de horizonte ou luz distante — sensação de longa jornada, não de catástrofe iminente",
-      "Cards internos: citações diretas de A Gênese e O Livro dos Espíritos com numeração de questão visível",
-      "Paleta serena: azul e branco, tipografia clara — transmitir calma e solidez doutrinária"
+      "Slide 1 em verde-musgo com título em Playfair Display off-white; slides seguintes em off-white e bege.",
+      "Citação de O Livro dos Espíritos em destaque, com tipografia Source Serif 4.",
+      "Imagem editorial suave de caminho em meio à natureza com luz natural, simbolizando jornada."
     ],
     "metrica": "Salvamentos",
-    "status": "Programado"
+    "status": "Ideia"
   },
   {
-    "id": "31",
-    "date": "19/05/2026",
+    "id": "51",
+    "date": "23/01/2027",
     "canal": "Instagram",
     "formato": "Post Estático",
-    "hookA": "Reflexão de semana: você estuda a doutrina ou apenas a consome?",
-    "hookB": "Existe diferença entre ler Kardec e estudar Kardec. Você sabe qual é?",
-    "descricao": "Consumir conteúdo espírita é fácil hoje. Podcasts, reels, cards bonitos.\n\nMas estudo é diferente de consumo.\n\nEstudar exige retorno ao texto original. Exige confrontar o que você leu com o que você vive. Exige dúvida produtiva — não certeza confortável.\n\n\"A fé que não suporta o exame da razão não é fé, é credulidade.\" — Kardec\n\nO app Saber Espírita foi pensado para quem quer ir além do consumo.\n\n🔗 Link na bio.\n\n#EstudoEspirita #FéRaciocinada #Kardec #Espiritismo #SaberEspirita #AprofundamentoEspirita",
-    "cta": "Conheça o app — link na bio.",
-    "objetivo": "MOFU",
-    "pilar": "Produto/App",
-    "responsavel": [
-      "E1",
-      "E3",
-      "E4"
-    ],
-    "brief": [
-      "Fundo claro com textura sutil de papel ou livro desfocado ao fundo",
-      "Citação em destaque tipográfico elegante, atribuição a Kardec em fonte menor",
-      "Minimalismo visual — o peso deve estar nas palavras, não nos elementos gráficos"
-    ],
-    "metrica": "Cliques no link",
-    "status": "Produzido"
-  },
-  {
-    "id": "32",
-    "date": "21/05/2026",
-    "canal": "Instagram",
-    "formato": "Carrossel",
-    "hookA": "Saúde mental e Espiritismo: onde a ciência e a doutrina se encontram — e onde divergem.",
-    "hookB": "Você usaria o Espiritismo no lugar de um psicólogo? Essa pergunta merece uma resposta séria.",
-    "descricao": "Um dos debates mais urgentes no Espiritismo contemporâneo:\n\nComo a doutrina se relaciona com saúde mental?\n\nHá quem substitua tratamento psicológico por práticas espíritas. Há quem descarte qualquer dimensão espiritual do sofrimento psíquico.\n\nA doutrina oferece uma terceira via — e ela é mais sofisticada do que os dois extremos.\n\n📖 Card 2 — O que o Espiritismo diz sobre a origem do sofrimento psíquico\n📖 Card 3 — Obsessão mediúnica x transtorno mental: como discernir?\n📖 Card 4 — O que Kardec diz sobre o uso da medicina e da ciência\n📖 Card 5 — Espiritismo como complemento, nunca como substituição\n📖 Card 6 — Onde buscar ajuda — e como integrar fé e cuidado\n\nFé raciocinada também se aplica ao cuidado com a mente.\n\n💡 Salve — tema delicado que merece atenção.\n\n#SaúdeMentalEEspiritismo #Espiritismo #Obsessão #Kardec #SaberEspirita #SaúdeMental #Psicologia",
-    "cta": "Salve e compartilhe com quem mistura ou separa demais esses dois mundos.",
+    "hookA": "O que a prece faz por quem já partiu?",
+    "hookB": "Orar pelos desencarnados ainda faz sentido?",
+    "descricao": "A prece pelos desencarnados é um dos pontos mais belos da Doutrina Espírita. Em O Evangelho segundo o Espiritismo, Kardec explica que a oração é um auxílio real aos espíritos que ainda se encontram em perturbação ou necessitam de consolo.\n\nNão se trata de misticismo, mas de comunhão fraterna: o pensamento amoroso alcança quem partiu e fortalece os laços de afeto que transcendem a morte.\n\nReserve um momento do seu dia para orar por quem você ama que já partiu.\n\n#Prece #Desencarnados #Espiritismo #Consolo #SaberEspírita",
+    "cta": "Salve este post e compartilhe com quem sente saudade de alguém.",
     "objetivo": "TOFU",
-    "pilar": "Educação Espírita",
-    "responsavel": [
-      "E1",
-      "E3",
-      "E4"
-    ],
-    "brief": [
-      "Capa visual com dois círculos que se intersectam — um representando ciência, outro espiritualidade",
-      "Cards internos: diagramação limpa, linguagem cuidadosa e não alarmista, sem sensacionalismo",
-      "Nota de rodapé discreta em card final: 'Este conteúdo não substitui acompanhamento profissional'"
-    ],
-    "metrica": "Salvamentos",
-    "status": "Programado"
-  },
-  {
-    "id": "33",
-    "date": "23/05/2026",
-    "canal": "Instagram",
-    "formato": "Post Estático",
-    "hookA": "Prece não é pedido. É postura moral.",
-    "hookB": "O que você entende por orar? A doutrina tem uma resposta que pode surpreender você.",
-    "descricao": "Muita gente foi ensinada que orar é pedir.\n\nO Espiritismo ensina algo mais profundo:\na oração é, antes de tudo, uma postura da alma diante da existência.\n\nNão é transação. É comunhão.\nNão é negociação. É reconhecimento.\n\n\"A prece é o ato mais elevado da inteligência humana, porque é o reconhecimento da dependência do ser em relação ao Criador.\" — Kardec, O Evangelho segundo o Espiritismo\n\nOre sem pedir nada. Veja o que acontece.\n\n#Prece #Oração #Espiritismo #Kardec #EvangelhoSegundoOEspiritismo #SaberEspirita #ReflexãoEspirita",
-    "cta": "Salve para reler nos momentos difíceis.",
-    "objetivo": "MOFU",
     "pilar": "Prece e Consolo",
     "responsavel": [
       "E1",
@@ -749,22 +557,22 @@
       "E4"
     ],
     "brief": [
-      "Visual contemplativo: luz suave, fundo claro ou azul muito claro, tipografia serena",
-      "Citação em destaque com espaço em branco generoso ao redor — silêncio visual intencional",
-      "Sem imagens religiosas explícitas — apenas luz e texto"
+      "Fundo off-white com tipografia Playfair Display em verde-musgo e texto em Source Serif 4.",
+      "Imagem editorial suave de vela ou luz natural, em tons de bege e verde-sálvia, sem elementos místicos.",
+      "Layout limpo e arejado, com amplo espaço em branco e hierarquia visual clara."
     ],
-    "metrica": "Salvamentos",
-    "status": "Programado"
+    "metrica": "Compartilhamentos",
+    "status": "Ideia"
   },
   {
-    "id": "34",
-    "date": "26/05/2026",
+    "id": "52",
+    "date": "25/01/2027",
     "canal": "Instagram",
     "formato": "Carrossel",
-    "hookA": "O que acontece quando o centro espírita vira palco?",
-    "hookB": "Você já saiu de um centro espírita mais confuso do que entrou? Você não está sozinho.",
-    "descricao": "Uma das dores mais reais de quem busca o Espiritismo hoje:\n\nChegar a um centro e encontrar espetáculo, personalismo, drama espiritual — em vez de estudo e fraternidade.\n\nIsso não é crítica ao movimento espírita. É uma realidade que a própria doutrina nos convida a examinar.\n\n📖 Card 2 — O que Kardec estabeleceu sobre como devem ser os centros espíritas\n📖 Card 3 — Sinais de um ambiente doutrinariamente saudável\n📖 Card 4 — Sinais de alerta: quando o centro se torna obstáculo\n📖 Card 5 — O papel do estudo individual quando o grupo falha\n📖 Card 6 — Você pode estudar com seriedade mesmo longe de um bom centro\n\nA doutrina não depende de um endereço para ser vivida.\n\n💡 Salve — para quem está em dúvida sobre seu grupo de estudos.\n\n#CentroEspirita #Espiritismo #Kardec #SaberEspirita #EstudoEspirita #FéRaciocinada #Espiritismo2026",
-    "cta": "Salve e compartilhe com alguém que está buscando um lugar de estudo sério.",
+    "hookA": "Por que esquecemos vidas passadas?",
+    "hookB": "O esquecimento do passado é uma bênção?",
+    "descricao": "Muitos perguntam por que não lembramos de existências anteriores. A Doutrina Espírita responde: o esquecimento é uma misericórdia divina.\n\nEm O Livro dos Espíritos (q. 392), Kardec explica que a lembrança de faltas passadas poderia gerar desânimo e conflitos. O esquecimento permite recomeçar com liberdade e responsabilidade, sem o peso de culpas antigas.\n\nDeslize para compreender como essa lei concilia justiça e misericórdia.\n\n#EsquecimentoDoPassado #Reencarnação #Espiritismo #AllanKardec #SaberEspírita",
+    "cta": "Compartilhe este carrossel com quem questiona a reencarnação.",
     "objetivo": "TOFU",
     "pilar": "Educação Espírita",
     "responsavel": [
@@ -773,46 +581,22 @@
       "E4"
     ],
     "brief": [
-      "Capa com metáfora visual de espaço vazio e limpo vs. agitação — dois ambientes contrastantes",
-      "Cards internos with checklists visuais elegantes: ícones simples de verificação em dourado e cinza",
-      "Tom acolhedor, nunca acusatório — o post é para quem sofreu, não para julgar quem causou"
+      "Capa em verde-musgo com título em Playfair Display branco; slides internos em off-white e bege.",
+      "Citação de O Livro dos Espíritos em destaque, com tipografia Source Serif 4.",
+      "Imagem editorial suave de página virada ou livro aberto com luz natural, simbolizando recomeço."
     ],
-    "metrica": "Salvamentos",
-    "status": "Produzido"
+    "metrica": "Compartilhamentos",
+    "status": "Ideia"
   },
   {
-    "id": "35",
-    "date": "28/05/2026",
-    "canal": "Instagram",
-    "formato": "Carrossel",
-    "hookA": "Como o Saber Espírita surgiu — e por que construímos do jeito que construímos.",
-    "hookB": "Por que um app de estudo espírita? Bastidores e intenção por trás do projeto.",
-    "descricao": "Não criamos o Saber Espírita para ser mais um canal de conteúdo espírita.\n\nCriamos porque percebemos que existe muita informação espírita circulando — e pouca estrutura para transformar essa informação em estudo real.\n\nO app foi pensado para quem quer:\n✔ Estudar com método, não com fragmentos\n✔ Fixar o que aprendeu com quizzes baseados nas obras\n✔ Ter acesso a trilhas organizadas do básico ao avançado\n✔ Orar com textos que fazem sentido doutrinário\n\nIsso é o que tentamos construir.\n\nNão somos perfeitos — mas somos sérios.\n\n🔗 Link na bio para conhecer o app.\n\n#SaberEspirita #AppEspirita #Bastidores #EstudoEspirita #Espiritismo #Kardec #FéRaciocinada",
-    "cta": "Conheça o app — link na bio. Se já usa, conta nos comentários o que mais gosta.",
-    "objetivo": "BOFU",
-    "pilar": "Prova e Autoridade",
-    "responsavel": [
-      "E1",
-      "E3",
-      "E4"
-    ],
-    "brief": [
-      "Capa com visual de construção ou projeto — sensação de algo sendo feito com cuidado e intenção",
-      "Cards internos com capturas conceituais do app (não prints crus) e bullets de funcionalidades",
-      "Tom pessoal e honesto — falar como fundadores, não como marca corporativa"
-    ],
-    "metrica": "Cliques no link",
-    "status": "Programado"
-  },
-  {
-    "id": "36",
-    "date": "30/05/2026",
+    "id": "53",
+    "date": "27/01/2027",
     "canal": "Instagram",
     "formato": "Reels",
-    "hookA": "3 perguntas que todo espírita deveria conseguir responder — mas a maioria não consegue.",
-    "hookB": "Você conhece a doutrina ou acha que conhece? Teste rápido.",
-    "descricao": "Não é teste para envergonhar ninguém.\n\nÉ um convite honesto para perceber onde estão os gaps no nosso entendimento doutrinário — e transformar isso em estudo.\n\n🎬 Neste Reel: 3 perguntas básicas que revelam muito sobre a profundidade do estudo espírita.\n\nAs respostas? Nos slides seguintes — ou no app, que tem quizzes diários baseados nas obras.\n\n🔗 Link na bio.\n\n#Espiritismo #EstudoEspirita #SaberEspirita #Kardec #QuizEspirita #FéRaciocinada #AprendizagemEspirita",
-    "cta": "Acesse o app para mais quizzes como esse — link na bio.",
+    "hookA": "Você sabia que o app Saber Espírita tem um glossário contextual?",
+    "hookB": "Estudar a Doutrina ficou mais fácil: conheça o glossário do app.",
+    "descricao": "Estudar Espiritismo com profundidade exige compreender termos e conceitos. Pensando nisso, o app Saber Espírita oferece um Glossário Contextual dentro das aulas: basta tocar na palavra e ver a explicação na hora.\n\nAlém disso, você conta com trilhas progressivas, narração em voz alta, fórum fraterno e certificados digitais. Tudo para tornar o estudo mais claro e constante.\n\nBaixe o app e experimente. O link está na bio.\n\n#AppSaberEspírita #EstudoEspírita #Glossário #Espiritismo #SaberEspírita",
+    "cta": "Clique no link da bio e conheça o Glossário Contextual do app.",
     "objetivo": "BOFU",
     "pilar": "Produto/App",
     "responsavel": [
@@ -821,22 +605,22 @@
       "E4"
     ],
     "brief": [
-      "Reel dinâmico: pergunta aparece, pausa dramática de 2s, resposta surge — ritmo de quiz",
-      "Texto branco sobre fundo azul profundo, tipografia grande e legível em mobile",
-      "Produção simples no CapCut: 3 telas de pergunta + transição suave; duração 30-40s"
+      "Vídeo simples com gravação de tela do app mostrando o glossário em ação, com texto sobreposto em Playfair Display.",
+      "Paleta verde-musgo, bege e off-white, com tipografia legível e alto contraste.",
+      "Duração curta (até 30s), com chamada final para o link da bio."
     ],
     "metrica": "Cliques no link",
-    "status": "Programado"
+    "status": "Ideia"
   },
   {
-    "id": "37",
-    "date": "31/05/2026",
+    "id": "54",
+    "date": "29/01/2027",
     "canal": "Instagram",
-    "formato": "Post Estático",
-    "hookA": "Maio acabou. O estudo continua.",
-    "hookB": "O que você levou deste mês — e o que ainda precisa aprofundar?",
-    "descricao": "Este mês falamos sobre coisas que raramente aparecem no conteúdo espírita convencional:\n\n— Psicografia como produto\n— Polarização política e fraternidade\n— Canais duvidosos e como discernir\n— A regeneração do mundo sem profecia\n— Saúde mental e Espiritismo\n— Centros espíritas que viram palco\n\nNão para criar polêmica. Mas porque fé raciocinada exige olhar para o que é real.\n\nEm junho, continuamos.\n\nSe este conteúdo foi útil para você, compartilhe com alguém que busca estudar de forma séria.\n\n#SaberEspirita #Espiritismo #Kardec #FéRaciocinada #EstudoEspirita #ResumoDoMês",
-    "cta": "Compartilhe com quem você quer estudar junto.",
+    "formato": "Carrossel",
+    "hookA": "O que Kardec descobriu ao analisar as mesas girantes?",
+    "hookB": "Como nasceu o método científico do Espiritismo?",
+    "descricao": "As mesas girantes ficaram famosas em Paris no século XIX, mas poucos sabem como Allan Kardec as estudou com rigor. Ele não se contentou com o fenômeno: buscou causas, testou hipóteses e comparou respostas de diferentes médiuns.\n\nEm O Livro dos Médiuns, Kardec descreve o Controle Universal do Ensino dos Espíritos, método que garantiu a coerência doutrinária. O Espiritismo nasceu, assim, como ciência de observação.\n\nDeslize para conhecer esse episódio fascinante da história da Doutrina.\n\n#MesasGirantes #MétodoCientífico #AllanKardec #História #SaberEspírita",
+    "cta": "Salve este carrossel e compartilhe com quem aprecia história e ciência.",
     "objetivo": "MOFU",
     "pilar": "Prova e Autoridade",
     "responsavel": [
@@ -845,11 +629,35 @@
       "E4"
     ],
     "brief": [
-      "Visual de encerramento: composição limpa com os temas do mês listados sutilmente ao fundo",
-      "Tipografia grande e serena no centro: 'O estudo continua.' — tom de convite, não de despedida",
-      "Paleta unificada do mês: azul profundo + dourado suave — consistência visual de fechamento"
+      "Slide 1 em verde-musgo com título em Playfair Display off-white; slides seguintes em off-white e bege.",
+      "Uso de citações de O Livro dos Médiuns em destaque, com tipografia Source Serif 4.",
+      "Imagem editorial suave de mesa e luz natural, remetendo ao século XIX, sem elementos caricaturais."
+    ],
+    "metrica": "Salvamentos",
+    "status": "Ideia"
+  },
+  {
+    "id": "55",
+    "date": "30/01/2027",
+    "canal": "Instagram",
+    "formato": "Post Estático",
+    "hookA": "O que a Doutrina Espírita ensina sobre a saudade?",
+    "hookB": "Saudade: dor ou laço de amor?",
+    "descricao": "A saudade é uma das experiências mais humanas. À luz do Espiritismo, ela não é apenas dor: é a prova de que o amor transcende a matéria.\n\nEm O Livro dos Espíritos (q. 938), Kardec aborda a saudade como um sentimento que pode ser cultivado com serenidade, na certeza de que os laços afetivos permanecem além da morte. A prece e a lembrança amorosa são formas de manter viva essa conexão.\n\nQue a saudade seja um convite à gratidão e à esperança.\n\n#Saudade #Amor #Espiritismo #Consolo #SaberEspírita",
+    "cta": "Compartilhe este post com quem sente saudade de alguém.",
+    "objetivo": "TOFU",
+    "pilar": "Prece e Consolo",
+    "responsavel": [
+      "E1",
+      "E3",
+      "E4"
+    ],
+    "brief": [
+      "Fundo off-white com tipografia Playfair Display em verde-musgo e texto em Source Serif 4.",
+      "Imagem editorial suave de luz natural através de uma janela, em tons de bege e verde-sálvia.",
+      "Layout limpo e arejado, com amplo espaço em branco e hierarquia visual clara."
     ],
     "metrica": "Compartilhamentos",
-    "status": "Programado"
+    "status": "Ideia"
   }
 ]

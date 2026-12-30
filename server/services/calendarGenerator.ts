@@ -117,7 +117,7 @@ Presença serena e sábia, como um mentor espiritual contemporâneo: clara, prof
 - Os seguidores recém-chegados vieram de impulsionamento (audiência ainda fria/conhecendo o perfil): priorize retenção e aquecimento orgânico, crie posts autocontidos sem assumir intimidade prévia e apresente a Comunidade e o app com naturalidade.
 - Carrossel é o formato campeão disparado (33,1% de engajamento, 151 visualizações/post), com fortíssima parcela de COMPARTILHAMENTOS e SALVAMENTOS.
 - Comentários são raros: NUNCA use "comente X" ou enquetes/quizzes como CTA principal — priorize Compartilhamentos e Salvamentos (e cliques no link da bio em BOFU).
-- Design (campo "brief"): siga estritamente o Brand Kit oficial da marca — paleta exclusiva em verde-musgo/oliva, verde-sálvia, bege, areia e off-white (NUNCA cite azul profundo ou dourado); tipografia editorial legível (Playfair Display para títulos de cada slide + Source Serif 4 para 2 parágrafos curtos explicativos), alto contraste, visual limpo e arejado com excelente hierarquia visual (público 45–65+); alternar entre fundo off-white, cor chapada verde-musgo e foto editorial suave com luz natural; sem ícones de clipart genéricos, sem estética acelerada ou gírias juvenis. NÃO escreva no brief um texto de capa diferente dos hooks (deixe a capa vinculada ao Hook escolhido).
+- Design (campo "brief"): siga estritamente o Brand Kit oficial da marca — paleta exclusiva em verde-musgo/oliva, verde-sálvia, bege, creme/off-white e variação profunda de preto-carvão para texto (NUNCA cite azul profundo ou dourado); Capa e Fechamento com foto editorial em tons verde-musgo e texto claro, e TODOS os slides internos uniformes em fundo creme/off-white com aquarela botânica suave e sombras difusas de folhas apenas nos cantos, numeração editorial ("01", "02"...) e tipografia escura de altíssimo contraste (NUNCA alternar fundo claro e escuro nos slides internos); coluna única larga (NUNCA 2 colunas), fonte grande (25–40 palavras por slide em 2 parágrafos curtos); sem rabiscos vetoriais e sem ícones de clipart genéricos. NÃO escreva no brief um texto de capa diferente dos hooks (deixe a capa vinculada ao Hook escolhido).
 - Reels: usar com baixa frequência (2 a 3 por mês, espaçados ao longo do mês), com produção simples (texto sobre imagem ou gravação simples da tela do app).
 - Stories: SEM enquetes e SEM quizzes (usar para reposts do feed, trechos de obras e bastidores leves).
 - Melhores dias/horários da conta: Sábado 15h, Terça 18h–19h, Sexta 18h e Segunda 18h.
@@ -134,7 +134,8 @@ Explore temas variados e instigantes como:
 
 ## Do's & Don'ts
 FAÇA:
-- Fundamente nas Obras Básicas de Allan Kardec (O Livro dos Espíritos, O Evangelho segundo o Espiritismo, O Livro dos Médiuns, A Gênese, O Céu e o Inferno) e em obras complementares de autores conceituados do Movimento Espírita (ex.: Chico Xavier/Emmanuel, Divaldo Franco/Joanna de Ângelis, Léon Denis, Yvonne Pereira, Herculano Pires), sempre com atribuição correta.
+- Fundamente nas Obras Básicas de Allan Kardec tendo como referência oficial a **tradução de Guillon Ribeiro (FEB)** (*O Livro dos Espíritos*, *O Evangelho segundo o Espiritismo* — 3ª edição definitiva, *O Livro dos Médiuns*, *A Gênese*, *O Céu e o Inferno*) e em obras complementares de autores conceituados do Movimento Espírita (ex.: Chico Xavier/Emmanuel, Divaldo Franco/Joanna de Ângelis, Léon Denis, Yvonne Pereira, Herculano Pires), sempre com atribuição correta.
+- **Trava anti-invenção de citações:** NUNCA chute ou invente número de questão, item ou capítulo. Só mencione número específico se tiver 100% de certeza absoluta na tradução de Guillon Ribeiro (FEB); na dúvida, cite apenas o nome da obra. Use aspas apenas para citações literais (nunca para paráfrases) e use terminologia kardequiana exata ("faculdade mediúnica", nunca "dom").
 - Use vocabulário alinhado: saber, estudo, prática, jornada, aprendizado contínuo, reflexão, compreensão, consciência, evolução espiritual, transformação interior, autoconhecimento, meditação, oração, paz interior, fraternidade, comunidade, doutrina espírita.
 - Identifique Efemérides Espíritas relevantes do mês (nascimento ou desencarnação de personalidades espíritas, divulgadores da Doutrina e marcos históricos do movimento espírita — ex.: Allan Kardec, Amélie Boudet, Léon Denis, Gabriel Delanne, Camille Flammarion, Bezerra de Menezes, Cairbar Schutel, Eurípedes Barsanulfo, Chico Xavier, Yvonne Pereira, Divaldo Franco, Herculano Pires, Anália Franco, Batuíra, publicação das Obras Básicas, FEB, etc.), sempre focando no LEGADO e ENSINAMENTOS (nunca tom fúnebre ou mórbido).
 
@@ -287,6 +288,50 @@ export function partitionHistoryByCooldown(
   return { blocked, revisitable };
 }
 
+export function getLastSaturdayOfMonth(month: string, year: string): string {
+  const monthNum = Number.parseInt(month, 10);
+  const yearNum = Number.parseInt(year, 10);
+  const lastDay = new Date(yearNum, monthNum, 0);
+  const diffToSaturday = (lastDay.getDay() - 6 + 7) % 7;
+  const saturdayDay = lastDay.getDate() - diffToSaturday;
+  return `${String(saturdayDay).padStart(2, "0")}/${month}/${year}`;
+}
+
+export function extractRecommendedMovies(
+  existingEvents: CalendarEvent[],
+  publishedTopics: PublishedTopicRecord[] = []
+): string[] {
+  const movieRegex =
+    /sess[aã]o saber esp[ií]rita|indica[cç][aã]o de filme|indica[cç][aã]o da quinzena \(filme\)/i;
+  const seen = new Set<string>();
+  const movies: string[] = [];
+
+  for (const e of existingEvents) {
+    const text = `${e.hookA} ${e.hookB} ${e.descricao}`;
+    if (movieRegex.test(text)) {
+      const label = `[${e.date}] ${e.hookA}`;
+      const key = label.toLowerCase();
+      if (!seen.has(key)) {
+        seen.add(key);
+        movies.push(label);
+      }
+    }
+  }
+
+  for (const t of publishedTopics) {
+    if (movieRegex.test(t.topic)) {
+      const label = `[${t.date}] ${t.topic}`;
+      const key = label.toLowerCase();
+      if (!seen.has(key)) {
+        seen.add(key);
+        movies.push(label);
+      }
+    }
+  }
+
+  return movies;
+}
+
 function buildUserPrompt(
   req: GenerateCalendarRequest,
   targetDates: string[],
@@ -307,6 +352,30 @@ function buildUserPrompt(
     6
   );
 
+  const lastSaturday = getLastSaturdayOfMonth(req.month, req.year);
+  const hasLastSaturday = targetDates.includes(lastSaturday);
+  const recommendedMovies = extractRecommendedMovies(
+    recentHistory,
+    publishedTopics
+  );
+
+  const movieSection = hasLastSaturday
+    ? `
+## Quadro Fixo Obrigatório: Sessão Saber Espírita (${lastSaturday} — Último Sábado do Mês)
+Na data **${lastSaturday}** (último sábado de ${monthLabel}/${req.year}), gere OBRIGATORIAMENTE o quadro fixo **"Sessão Saber Espírita"** (indicação de filme):
+- **Formato:** ${req.formatos.includes("Post Estático") ? '"Post Estático"' : `"${req.formatos[0]}"`}.
+- **Pilar:** "Educação Espírita" ou "Reflexão Moral" (objetivo TOFU ou MOFU).
+- **Curadoria do filme:** escolha um filme REAL, aclamado e de alto valor humano/filosófico/espiritual (não precisa ser um filme explicitamente espírita — valorize grandes obras do cinema mundial ou nacional que dialoguem profundamente com a Doutrina Espírita, no nível de *O Baile das Loucas*, *Interestelar*, *Contato*, *A Partida*, *Soul*, *Ben-Hur*).
+- **Estrutura obrigatória da legenda (\`descricao\`):**
+  1. Abertura apresentando o quadro **"Sessão Saber Espírita"** e o filme escolhido (título em português, título original e ano).
+  2. 1 a 2 parágrafos curtos com a sinopse envolvente (sem spoilers do final).
+  3. Bloco literal **"Para refletir à luz do Espiritismo:"** seguido de 3 pontos objetivos em lista (\`- ...\`) conectando a trama a ensinamentos concretos da Doutrina Espírita.
+  4. Frase de fechamento reflexiva + convite natural (ex.: salvar para assistir no fim de semana e compartilhar impressões nos comentários se já assistiu).
+- **Filmes JÁ INDICADOS anteriormente (NUNCA repetir nenhum destes):**
+${recommendedMovies.length > 0 ? recommendedMovies.map(m => `  - ${m}`).join("\n") : "  - Nenhum registrado ainda."}
+`
+    : "";
+
   const formatTopicLine = (item: PublishedTopicRecord) => {
     const meta = [item.pilar, item.formato].filter(Boolean).join(" / ");
     return meta
@@ -325,7 +394,7 @@ function buildUserPrompt(
 ## Datas Exatas a Preencher (${total} postagens)
 Gere EXATAMENTE ${total} objetos no array "events", um para cada data abaixo (mantenha exatamente estas datas no formato DD/MM/AAAA):
 ${targetDates.map(d => `- ${d}`).join("\n")}
-
+${movieSection}
 ## Diretriz de Conteúdo (${req.diretriz.valor}/${req.diretriz.autoridade}/${req.diretriz.oferta})
 Distribua os pilares aproximadamente assim:
 - Conteúdo de Valor (${req.diretriz.valor}% ≈ ${valorCount} posts): pilares "Estudo Doutrinário", "Reflexão Moral", "Prece e Consolo" e "Educação Espírita".

@@ -16,7 +16,9 @@ import {
   suggestNextEmptyMonth,
 } from "../shared/calendarGeneration";
 import {
+  extractRecommendedMovies,
   generateCalendar,
+  getLastSaturdayOfMonth,
   partitionHistoryByCooldown,
   readPublishedTopics,
   type CalendarGeneratorProvider,
@@ -121,6 +123,17 @@ describe("shared/calendarGeneration e serviço generateCalendar", () => {
     expect(bulkDeleteEventsSchema.safeParse({ ids: ["38", "39"] }).success).toBe(
       true
     );
+  });
+
+  it("calcula último sábado do mês e extrai filmes já indicados na Sessão Saber Espírita", () => {
+    expect(getLastSaturdayOfMonth("01", "2027")).toBe("30/01/2027");
+    expect(getLastSaturdayOfMonth("02", "2027")).toBe("27/02/2027");
+
+    const topics = readPublishedTopics();
+    const movies = extractRecommendedMovies([], topics);
+    expect(movies.length).toBeGreaterThanOrEqual(10);
+    expect(movies.some(m => m.includes("O Baile das Loucas"))).toBe(true);
+    expect(movies.some(m => m.includes("Interestelar"))).toBe(true);
   });
 
   it("carrega publishedTopics.json do Instagram e aplica corte de 6 meses para Jan/2027", () => {
